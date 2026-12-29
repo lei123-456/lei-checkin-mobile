@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-29 13:32:24",
+  "at": "2026-12-29 14:41:28",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -40,16 +40,16 @@
           "report": "B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
           "need_refresh": false,
           "reward_after": {
-            "coins": 50,
-            "login": true,
-            "share": true,
-            "watch": true
+            "login": null,
+            "watch": null,
+            "share": null,
+            "coins": null
           },
           "reward_before": {
-            "coins": 50,
             "login": true,
+            "watch": true,
             "share": true,
-            "watch": true
+            "coins": 50
           }
         }
       ]
