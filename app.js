@@ -321,9 +321,12 @@
       Object.keys(m).forEach(function (k) {
         var s = m[k] || {};
         var label = ({ workbuddy: 'WorkBuddy', weibo: '微博', bilibili: 'B站', doubao: '豆包' })[k] || k;
-        rows.push('<div class="h-row"><span class="h-tag ' + (s.ok ? 'ok' : 'bad') + '">' + label + '</span><span>' + esc(s.report || '无回报') + '</span></div>');
-        (Array.isArray(s.accounts) ? s.accounts : []).forEach(function (a) {
-          rows.push('<div class="h-row"><span class="h-tag">' + esc(a.name || label) + '</span><span>' + esc(a.report || '') + '</span></div>');
+        var accs = Array.isArray(s.accounts) ? s.accounts : [];
+        if (!(k === 'bilibili' && accs.length)) {
+          rows.push('<div class="h-row"><span class="h-tag ' + (s.ok ? 'ok' : 'bad') + '">' + label + '</span><span>' + esc(s.report || '无回报') + '</span></div>');
+        }
+        accs.forEach(function (a) {
+          rows.push('<div class="h-row"><span class="h-tag ' + (a.ok ? 'ok' : 'bad') + '">' + esc(a.name || label) + '</span><span>' + esc(a.report || '') + '</span></div>');
         });
       });
       return '<details class="hist"' + (i === 0 ? ' open' : '') + '>'
