@@ -1,179 +1,211 @@
 [
- {
-  "alerts": [],
-  "at": "2026-12-29 13:32:24",
-  "ok": true,
-  "source": "github-actions",
-  "stations": [
-   {
-    "accounts": [
-     {
-      "name": "雷豪",
-      "ok": true,
-      "refreshed": false,
-      "report": "今日旅行名额已用完",
-      "result": "ALREADY",
-      "streak_days": 13,
-      "today_checked_in": true,
-      "total_credits": 1300,
-      "uid": "7983a495-1722-4595-b3ee-8d4a5dd0628c"
-     },
-     {
-      "name": "沐尘",
-      "ok": true,
-      "refreshed": false,
-      "report": "今日旅行名额已用完",
-      "result": "ALREADY",
-      "streak_days": 6,
-      "today_checked_in": true,
-      "total_credits": 600,
-      "uid": "d021d5db-eb50-47cc-b11c-fbfa1b1a6a2e"
-     }
-    ],
-    "ok": true,
-    "report": "WorkBuddy：雷豪 今日旅行名额已用完；沐尘 今日旅行名额已用完",
-    "station": "workbuddy"
-   },
-   {
-    "accounts": [
-     {
-      "name": "本机B站",
-      "need_refresh": false,
-      "nickname": "红才帮帮主",
-      "ok": true,
-      "report": "B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
-      "result": "OK",
-      "reward_after": {
-       "coins": 50,
-       "login": true,
-       "share": true,
-       "watch": true
+  {
+    "at": "2026-12-29 13:12:51",
+    "ok": false,
+    "source": "github-actions",
+    "alerts": [],
+    "stations": [
+      {
+        "station": "workbuddy",
+        "ok": true,
+        "result": "SKIPPED",
+        "report": "未配置 WB_ACCOUNTS_JSON，跳过"
       },
-      "reward_before": {
-       "coins": 50,
-       "login": true,
-       "share": true,
-       "watch": true
+      {
+        "station": "bilibili",
+        "ok": true,
+        "result": "SKIPPED",
+        "report": "未配置 BILI_COOKIES_JSON，跳过"
+      },
+      {
+        "station": "weibo",
+        "ok": false,
+        "result": "NO_COOKIE",
+        "report": "未配置 WEIBO_COOKIE，跳过"
+      },
+      {
+        "station": "doubao",
+        "ok": true,
+        "result": "STATUS_ONLY",
+        "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」"
       }
-     }
-    ],
+    ]
+  },
+  {
+    "alerts": [],
+    "at": "2026-12-29 13:32:24",
     "ok": true,
-    "report": "B站：本机B站 B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
-    "station": "bilibili"
-   },
-   {
-    "details": [
-     {
-      "msg": "今日已签",
-      "ok": true,
-      "topic": "100808f22777678bb2b92177e5eef09f0d3b07"
-     },
-     {
-      "msg": "今日已签",
-      "ok": true,
-      "topic": "100808b09207f5c299c42708e1badb72c04025"
-     },
-     {
-      "msg": "今日已签",
-      "ok": true,
-      "topic": "10080864fa4b293d6872f97ef841246f78a97c"
-     },
-     {
-      "msg": "今日已签",
-      "ok": true,
-      "topic": "1008082be446577762bb6cec8681f5e2d67d18"
-     },
-     {
-      "msg": "今日已签",
-      "ok": true,
-      "topic": "1008083f23f87ce44741c4da5ef2cae7bb2007"
-     },
-     {
-      "msg": "今日已签",
-      "ok": true,
-      "topic": "1008088d0d930fa23920135c3ffdf942213730"
-     },
-     {
-      "msg": "今日已签",
-      "ok": true,
-      "topic": "100808a2c1c5035b2fa40b7b16d608134b479f"
-     },
-     {
-      "msg": "今日已签",
-      "ok": true,
-      "topic": "10080854850d68e7c5a6c3794a2846fd4ef6d2"
-     },
-     {
-      "msg": "今日已签",
-      "ok": true,
-      "topic": "100808ccb61d96c8f867d4f6c412e95c4f173a"
-     },
-     {
-      "msg": "今日已签",
-      "ok": true,
-      "topic": "100808d96bbd3ef7ab3d40292b68af29bf2670"
-     },
-     {
-      "msg": "今日已签",
-      "ok": true,
-      "topic": "1008087cc78e563453101a530846eb3cb85646"
-     },
-     {
-      "msg": "今日已签",
-      "ok": true,
-      "topic": "1008086fe4707a2b103ee694ce0d0319e62e2e"
-     },
-     {
-      "msg": "今日已签",
-      "ok": true,
-      "topic": "1008085e51bd12e9aa65ff3dab96110bda3bda"
-     },
-     {
-      "msg": "今日已签",
-      "ok": true,
-      "topic": "100808bbe5b45eaadb1e26b60b40e47d5e69c4"
-     },
-     {
-      "msg": "今日已签",
-      "ok": true,
-      "topic": "100808b1230963d85a57330037626e168bf7f3"
-     },
-     {
-      "msg": "今日已签",
-      "ok": true,
-      "topic": "1008088bad3e9dbbeae812151a91a353fad61b"
-     },
-     {
-      "msg": "今日已签",
-      "ok": true,
-      "topic": "10080845d0d69c302484e96bd1c575992a4d4b"
-     },
-     {
-      "msg": "今日已签",
-      "ok": true,
-      "topic": "1008085533e86e324b00a18f5b1816b6d18bec"
-     },
-     {
-      "msg": "今日已签",
-      "ok": true,
-      "topic": "100808b7f78eb50c75bf04548382d593f9ed81"
-     }
-    ],
-    "ok": true,
-    "report": "微博超话：19/19 个已签/成功",
-    "result": "OK",
-    "signed": 19,
-    "station": "weibo",
-    "total": 19
-   },
-   {
-    "detail": "未配置 DOUBAO_COOKIE，仅输出状态",
-    "ok": true,
-    "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」",
-    "result": "STATUS_ONLY",
-    "station": "doubao",
-    "status": "manual"
-   }
-  ]
- }
+    "source": "github-actions",
+    "stations": [
+      {
+        "accounts": [
+          {
+            "name": "雷豪",
+            "ok": true,
+            "refreshed": false,
+            "report": "今日旅行名额已用完",
+            "result": "ALREADY",
+            "streak_days": 13,
+            "today_checked_in": true,
+            "total_credits": 1300,
+            "uid": "7983a495-1722-4595-b3ee-8d4a5dd0628c"
+          },
+          {
+            "name": "沐尘",
+            "ok": true,
+            "refreshed": false,
+            "report": "今日旅行名额已用完",
+            "result": "ALREADY",
+            "streak_days": 6,
+            "today_checked_in": true,
+            "total_credits": 600,
+            "uid": "d021d5db-eb50-47cc-b11c-fbfa1b1a6a2e"
+          }
+        ],
+        "ok": true,
+        "report": "WorkBuddy：雷豪 今日旅行名额已用完；沐尘 今日旅行名额已用完",
+        "station": "workbuddy"
+      },
+      {
+        "accounts": [
+          {
+            "name": "本机B站",
+            "need_refresh": false,
+            "nickname": "红才帮帮主",
+            "ok": true,
+            "report": "B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
+            "result": "OK",
+            "reward_after": {
+              "coins": 50,
+              "login": true,
+              "share": true,
+              "watch": true
+            },
+            "reward_before": {
+              "coins": 50,
+              "login": true,
+              "share": true,
+              "watch": true
+            }
+          }
+        ],
+        "ok": true,
+        "report": "B站：本机B站 B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
+        "station": "bilibili"
+      },
+      {
+        "details": [
+          {
+            "msg": "今日已签",
+            "ok": true,
+            "topic": "100808f22777678bb2b92177e5eef09f0d3b07"
+          },
+          {
+            "msg": "今日已签",
+            "ok": true,
+            "topic": "100808b09207f5c299c42708e1badb72c04025"
+          },
+          {
+            "msg": "今日已签",
+            "ok": true,
+            "topic": "10080864fa4b293d6872f97ef841246f78a97c"
+          },
+          {
+            "msg": "今日已签",
+            "ok": true,
+            "topic": "1008082be446577762bb6cec8681f5e2d67d18"
+          },
+          {
+            "msg": "今日已签",
+            "ok": true,
+            "topic": "1008083f23f87ce44741c4da5ef2cae7bb2007"
+          },
+          {
+            "msg": "今日已签",
+            "ok": true,
+            "topic": "1008088d0d930fa23920135c3ffdf942213730"
+          },
+          {
+            "msg": "今日已签",
+            "ok": true,
+            "topic": "100808a2c1c5035b2fa40b7b16d608134b479f"
+          },
+          {
+            "msg": "今日已签",
+            "ok": true,
+            "topic": "10080854850d68e7c5a6c3794a2846fd4ef6d2"
+          },
+          {
+            "msg": "今日已签",
+            "ok": true,
+            "topic": "100808ccb61d96c8f867d4f6c412e95c4f173a"
+          },
+          {
+            "msg": "今日已签",
+            "ok": true,
+            "topic": "100808d96bbd3ef7ab3d40292b68af29bf2670"
+          },
+          {
+            "msg": "今日已签",
+            "ok": true,
+            "topic": "1008087cc78e563453101a530846eb3cb85646"
+          },
+          {
+            "msg": "今日已签",
+            "ok": true,
+            "topic": "1008086fe4707a2b103ee694ce0d0319e62e2e"
+          },
+          {
+            "msg": "今日已签",
+            "ok": true,
+            "topic": "1008085e51bd12e9aa65ff3dab96110bda3bda"
+          },
+          {
+            "msg": "今日已签",
+            "ok": true,
+            "topic": "100808bbe5b45eaadb1e26b60b40e47d5e69c4"
+          },
+          {
+            "msg": "今日已签",
+            "ok": true,
+            "topic": "100808b1230963d85a57330037626e168bf7f3"
+          },
+          {
+            "msg": "今日已签",
+            "ok": true,
+            "topic": "1008088bad3e9dbbeae812151a91a353fad61b"
+          },
+          {
+            "msg": "今日已签",
+            "ok": true,
+            "topic": "10080845d0d69c302484e96bd1c575992a4d4b"
+          },
+          {
+            "msg": "今日已签",
+            "ok": true,
+            "topic": "1008085533e86e324b00a18f5b1816b6d18bec"
+          },
+          {
+            "msg": "今日已签",
+            "ok": true,
+            "topic": "100808b7f78eb50c75bf04548382d593f9ed81"
+          }
+        ],
+        "ok": true,
+        "report": "微博超话：19/19 个已签/成功",
+        "result": "OK",
+        "signed": 19,
+        "station": "weibo",
+        "total": 19
+      },
+      {
+        "detail": "未配置 DOUBAO_COOKIE，仅输出状态",
+        "ok": true,
+        "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」",
+        "result": "STATUS_ONLY",
+        "station": "doubao",
+        "status": "manual"
+      }
+    ]
+  }
 ]
