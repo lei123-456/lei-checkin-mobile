@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-30 13:42:07",
+  "at": "2026-12-30 19:26:21",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -7,13 +7,13 @@
     {
       "station": "workbuddy",
       "ok": true,
-      "report": "WorkBuddy：雷豪 领旅行礼物 +9 积分；今日旅行名额已用完；沐尘 今日旅行名额已用完",
+      "report": "WorkBuddy：雷豪 今日旅行名额已用完；沐尘 今日旅行名额已用完",
       "accounts": [
         {
           "name": "雷豪",
           "ok": true,
           "result": "ALREADY",
-          "report": "领旅行礼物 +9 积分；今日旅行名额已用完",
+          "report": "今日旅行名额已用完",
           "streak_days": 14,
           "total_credits": 1400
         },
@@ -40,10 +40,10 @@
           "report": "B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
           "need_refresh": false,
           "reward_after": {
-            "login": null,
-            "watch": null,
-            "share": null,
-            "coins": null
+            "login": true,
+            "watch": true,
+            "share": true,
+            "coins": 20
           },
           "reward_before": {
             "login": true,
