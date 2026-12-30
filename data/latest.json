@@ -1,29 +1,30 @@
 {
-  "at": "2026-12-29 23:50:54",
-  "ok": true,
+  "at": "2026-12-30 13:04:39",
+  "ok": false,
   "source": "github-actions",
-  "alerts": [],
+  "alerts": [
+    "workbuddy：雷豪（refresh_token 续期失败（HTTP 404），请重新抓取）",
+    "workbuddy：沐尘（refresh_token 续期失败（HTTP 404），请重新抓取）"
+  ],
   "stations": [
     {
       "station": "workbuddy",
-      "ok": true,
-      "report": "WorkBuddy：雷豪 今日旅行名额已用完；沐尘 今日旅行名额已用完",
+      "ok": false,
+      "report": "WorkBuddy：雷豪 refresh_token 续期失败（HTTP 404），请重新抓取；沐尘 refresh_token 续期失败（HTTP 404），请重新抓取",
       "accounts": [
         {
           "name": "雷豪",
-          "ok": true,
-          "result": "ALREADY",
-          "report": "今日旅行名额已用完",
-          "streak_days": 13,
-          "total_credits": 1300
+          "ok": false,
+          "result": "AUTH_EXPIRED",
+          "report": "refresh_token 续期失败（HTTP 404），请重新抓取",
+          "need_refresh": true
         },
         {
           "name": "沐尘",
-          "ok": true,
-          "result": "ALREADY",
-          "report": "今日旅行名额已用完",
-          "streak_days": 6,
-          "total_credits": 600
+          "ok": false,
+          "result": "AUTH_EXPIRED",
+          "report": "refresh_token 续期失败（HTTP 404），请重新抓取",
+          "need_refresh": true
         }
       ]
     },
@@ -40,16 +41,16 @@
           "report": "B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
           "need_refresh": false,
           "reward_after": {
-            "login": null,
-            "watch": null,
-            "share": null,
-            "coins": null
+            "login": true,
+            "watch": true,
+            "share": true,
+            "coins": 20
           },
           "reward_before": {
-            "login": null,
-            "watch": null,
-            "share": null,
-            "coins": null
+            "login": true,
+            "watch": true,
+            "share": true,
+            "coins": 20
           }
         }
       ]
