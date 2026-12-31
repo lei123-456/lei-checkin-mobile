@@ -1,5 +1,174 @@
 [
   {
+    "at": "2026-12-31 12:09:06",
+    "ok": true,
+    "source": "github-actions",
+    "alerts": [],
+    "stations": [
+      {
+        "station": "workbuddy",
+        "ok": true,
+        "report": "WorkBuddy：雷豪 领旅行礼物 +8 积分；今日旅行名额已用完；沐尘 领旅行礼物 +9 积分；今日旅行名额已用完",
+        "accounts": [
+          {
+            "name": "雷豪",
+            "ok": true,
+            "result": "ALREADY",
+            "report": "领旅行礼物 +8 积分；今日旅行名额已用完",
+            "streak_days": 15,
+            "total_credits": 1500
+          },
+          {
+            "name": "沐尘",
+            "ok": true,
+            "result": "ALREADY",
+            "report": "领旅行礼物 +9 积分；今日旅行名额已用完",
+            "streak_days": 8,
+            "total_credits": 800
+          }
+        ]
+      },
+      {
+        "station": "bilibili",
+        "ok": true,
+        "report": "B站：本机B站 B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
+        "accounts": [
+          {
+            "name": "本机B站",
+            "nickname": "红才帮帮主",
+            "ok": true,
+            "result": "OK",
+            "report": "B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
+            "need_refresh": false,
+            "reward_after": {
+              "login": true,
+              "watch": true,
+              "share": true,
+              "coins": 0
+            },
+            "reward_before": {
+              "login": true,
+              "watch": true,
+              "share": true,
+              "coins": 0
+            }
+          }
+        ]
+      },
+      {
+        "station": "weibo",
+        "ok": true,
+        "result": "OK",
+        "report": "微博超话：19/19 个已签/成功",
+        "signed": 19,
+        "total": 19,
+        "details": [
+          {
+            "topic": "100808f22777678bb2b92177e5eef09f0d3b07",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "100808b09207f5c299c42708e1badb72c04025",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "10080864fa4b293d6872f97ef841246f78a97c",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "1008082be446577762bb6cec8681f5e2d67d18",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "1008083f23f87ce44741c4da5ef2cae7bb2007",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "1008088d0d930fa23920135c3ffdf942213730",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "100808a2c1c5035b2fa40b7b16d608134b479f",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "10080854850d68e7c5a6c3794a2846fd4ef6d2",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "100808ccb61d96c8f867d4f6c412e95c4f173a",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "100808d96bbd3ef7ab3d40292b68af29bf2670",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "1008087cc78e563453101a530846eb3cb85646",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "1008086fe4707a2b103ee694ce0d0319e62e2e",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "1008085e51bd12e9aa65ff3dab96110bda3bda",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "100808bbe5b45eaadb1e26b60b40e47d5e69c4",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "100808b1230963d85a57330037626e168bf7f3",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "1008088bad3e9dbbeae812151a91a353fad61b",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "10080845d0d69c302484e96bd1c575992a4d4b",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "1008085533e86e324b00a18f5b1816b6d18bec",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "100808b7f78eb50c75bf04548382d593f9ed81",
+            "ok": true,
+            "msg": "今日已签"
+          }
+        ]
+      },
+      {
+        "station": "doubao",
+        "ok": true,
+        "result": "STATUS_ONLY",
+        "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」"
+      }
+    ]
+  },
+  {
     "at": "2026-12-31 02:51:16",
     "ok": true,
     "source": "github-actions",
