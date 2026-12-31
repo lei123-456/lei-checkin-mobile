@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-31 12:09:06",
+  "at": "2026-12-31 23:53:29",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -7,13 +7,13 @@
     {
       "station": "workbuddy",
       "ok": true,
-      "report": "WorkBuddy：雷豪 领旅行礼物 +8 积分；今日旅行名额已用完；沐尘 领旅行礼物 +9 积分；今日旅行名额已用完",
+      "report": "WorkBuddy：雷豪 今日旅行名额已用完；沐尘 今日旅行名额已用完",
       "accounts": [
         {
           "name": "雷豪",
           "ok": true,
           "result": "ALREADY",
-          "report": "领旅行礼物 +8 积分；今日旅行名额已用完",
+          "report": "今日旅行名额已用完",
           "streak_days": 15,
           "total_credits": 1500
         },
@@ -21,7 +21,7 @@
           "name": "沐尘",
           "ok": true,
           "result": "ALREADY",
-          "report": "领旅行礼物 +9 积分；今日旅行名额已用完",
+          "report": "今日旅行名额已用完",
           "streak_days": 8,
           "total_credits": 800
         }
