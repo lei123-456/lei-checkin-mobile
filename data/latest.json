@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01 23:08:35",
+  "at": "2027-01-01 23:10:11",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -41,14 +41,14 @@
               "source": "desktop"
             }
           ],
-          "remaining": 631.98,
+          "remaining": 629.98,
           "credit_total": 3895.0,
           "credit_expiry_at": 1801335008000,
           "credit_expiry_buckets": [
             {
               "date": "2027-01-31",
               "at": 1801335008000,
-              "amount": 531.98,
+              "amount": 529.98,
               "days_left": 29.2
             },
             {
@@ -59,7 +59,7 @@
             }
           ],
           "credit_expiry_d7": 0,
-          "credit_expiry_d30": 531.98,
+          "credit_expiry_d30": 529.98,
           "week_progress": [
             false,
             false,
@@ -93,9 +93,9 @@
             },
             {
               "name": "平台奖励积分",
-              "remaining": 131.98,
+              "remaining": 129.98,
               "total": 3395.0,
-              "used": 3263.02
+              "used": 3265.02
             },
             {
               "name": "模型专属积分",
@@ -344,412 +344,6 @@
           ]
         }
       ]
-    },
-    {
-      "station": "bilibili",
-      "ok": true,
-      "report": "B站：本机B站 B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
-      "accounts": [
-        {
-          "name": "本机B站",
-          "nickname": "红才帮帮主",
-          "ok": true,
-          "result": "OK",
-          "report": "B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
-          "need_refresh": false,
-          "profile": {
-            "bcoin": 0,
-            "exp_log": [
-              {
-                "delta": 5,
-                "reason": "分享视频奖励",
-                "time": "2027-01-01 10:47:23"
-              },
-              {
-                "delta": 5,
-                "reason": "登录奖励",
-                "time": "2027-01-01 10:47:23"
-              },
-              {
-                "delta": 5,
-                "reason": "观看视频奖励",
-                "time": "2027-01-01 10:47:23"
-              },
-              {
-                "delta": 5,
-                "reason": "观看视频奖励",
-                "time": "2026-12-31 02:50:27"
-              },
-              {
-                "delta": 5,
-                "reason": "登录奖励",
-                "time": "2026-12-31 02:50:27"
-              },
-              {
-                "delta": 5,
-                "reason": "分享视频奖励",
-                "time": "2026-12-31 02:50:27"
-              }
-            ],
-            "exp_next": "--",
-            "fav_count": 78,
-            "fav_folders": 4,
-            "follow_bangumi": 1,
-            "follow_cinema": 0,
-            "follower": 4,
-            "following": 268,
-            "likes": 1,
-            "mid": "33426131",
-            "today_exp": 0,
-            "today_tasks": {
-              "coin": false,
-              "login": true,
-              "share": true,
-              "watch": true
-            },
-            "unread": 5,
-            "videos": 1,
-            "views": 50,
-            "vip": "",
-            "vip_due_date": 1783785600000
-          },
-          "reward_after": {
-            "login": true,
-            "watch": true,
-            "share": true,
-            "coins": 0
-          },
-          "reward_before": {
-            "login": true,
-            "watch": true,
-            "share": true,
-            "coins": 0
-          }
-        }
-      ],
-      "profile": {
-        "bcoin": 0,
-        "exp_log": [
-          {
-            "delta": 5,
-            "reason": "分享视频奖励",
-            "time": "2027-01-01 10:47:23"
-          },
-          {
-            "delta": 5,
-            "reason": "登录奖励",
-            "time": "2027-01-01 10:47:23"
-          },
-          {
-            "delta": 5,
-            "reason": "观看视频奖励",
-            "time": "2027-01-01 10:47:23"
-          },
-          {
-            "delta": 5,
-            "reason": "观看视频奖励",
-            "time": "2026-12-31 02:50:27"
-          },
-          {
-            "delta": 5,
-            "reason": "登录奖励",
-            "time": "2026-12-31 02:50:27"
-          },
-          {
-            "delta": 5,
-            "reason": "分享视频奖励",
-            "time": "2026-12-31 02:50:27"
-          }
-        ],
-        "exp_next": "--",
-        "fav_count": 78,
-        "fav_folders": 4,
-        "follow_bangumi": 1,
-        "follow_cinema": 0,
-        "follower": 4,
-        "following": 268,
-        "likes": 1,
-        "mid": "33426131",
-        "today_exp": 0,
-        "today_tasks": {
-          "coin": false,
-          "login": true,
-          "share": true,
-          "watch": true
-        },
-        "unread": 5,
-        "videos": 1,
-        "views": 50,
-        "vip": "",
-        "vip_due_date": 1783785600000
-      }
-    },
-    {
-      "station": "weibo",
-      "ok": true,
-      "result": "OK",
-      "report": "微博超话：19/19 个已签/成功",
-      "signed": 19,
-      "total": 19,
-      "topics": [
-        {
-          "id": "100808f22777678bb2b92177e5eef09f0d3b07",
-          "name": "无畏契约",
-          "level": 4,
-          "level_label": "银超3",
-          "streak": 4
-        },
-        {
-          "id": "100808b09207f5c299c42708e1badb72c04025",
-          "name": "vivo",
-          "level": 4,
-          "level_label": "银超3",
-          "streak": 4
-        },
-        {
-          "id": "10080864fa4b293d6872f97ef841246f78a97c",
-          "name": "三角洲行动",
-          "level": 3,
-          "level_label": "银超2",
-          "streak": 4
-        },
-        {
-          "id": "1008082be446577762bb6cec8681f5e2d67d18",
-          "name": "小米",
-          "level": 2,
-          "level_label": "银超1",
-          "streak": 4
-        },
-        {
-          "id": "1008083f23f87ce44741c4da5ef2cae7bb2007",
-          "name": "永劫无间",
-          "level": 1,
-          "level_label": "超话",
-          "streak": 4
-        },
-        {
-          "id": "1008088d0d930fa23920135c3ffdf942213730",
-          "name": "腾讯游戏",
-          "level": 1,
-          "level_label": "超话",
-          "streak": 4
-        },
-        {
-          "id": "100808a2c1c5035b2fa40b7b16d608134b479f",
-          "name": "中原科技学院",
-          "level": 1,
-          "level_label": "超话",
-          "streak": 4
-        },
-        {
-          "id": "10080854850d68e7c5a6c3794a2846fd4ef6d2",
-          "name": "王者荣耀体验服",
-          "level": 1,
-          "level_label": "超话",
-          "streak": 4
-        },
-        {
-          "id": "100808ccb61d96c8f867d4f6c412e95c4f173a",
-          "name": "王者荣耀",
-          "level": 11,
-          "level_label": "钻超1",
-          "streak": 4
-        },
-        {
-          "id": "100808d96bbd3ef7ab3d40292b68af29bf2670",
-          "name": "斩虍",
-          "level": 4,
-          "level_label": "银超3",
-          "streak": 49
-        },
-        {
-          "id": "1008087cc78e563453101a530846eb3cb85646",
-          "name": "数码闲聊站",
-          "level": 3,
-          "level_label": "银超2",
-          "streak": 49
-        },
-        {
-          "id": "1008086fe4707a2b103ee694ce0d0319e62e2e",
-          "name": "李小友超话",
-          "level": 1,
-          "level_label": "超话",
-          "streak": 49
-        },
-        {
-          "id": "1008085e51bd12e9aa65ff3dab96110bda3bda",
-          "name": "小米科技",
-          "level": 1,
-          "level_label": "超话",
-          "streak": 49
-        },
-        {
-          "id": "100808bbe5b45eaadb1e26b60b40e47d5e69c4",
-          "name": "小白测评",
-          "level": 1,
-          "level_label": "超话",
-          "streak": 49
-        },
-        {
-          "id": "100808b1230963d85a57330037626e168bf7f3",
-          "name": "Redmi",
-          "level": 1,
-          "level_label": "超话",
-          "streak": 49
-        },
-        {
-          "id": "1008088bad3e9dbbeae812151a91a353fad61b",
-          "name": "皇室战争",
-          "level": 1,
-          "level_label": "超话",
-          "streak": 49
-        },
-        {
-          "id": "10080845d0d69c302484e96bd1c575992a4d4b",
-          "name": "部落冲突",
-          "level": 1,
-          "level_label": "超话",
-          "streak": 49
-        },
-        {
-          "id": "1008085533e86e324b00a18f5b1816b6d18bec",
-          "name": "卢伟冰",
-          "level": 1,
-          "level_label": "超话",
-          "streak": 49
-        },
-        {
-          "id": "100808b7f78eb50c75bf04548382d593f9ed81",
-          "name": "不是陈泽",
-          "level": 11,
-          "level_label": "钻超1",
-          "streak": 49
-        }
-      ],
-      "profile": {
-        "credit": "阳光信用较好",
-        "followers": 46,
-        "following": 164,
-        "ip": "河南",
-        "location": "陕西 西安",
-        "mbrank": 1,
-        "recent": [
-          {
-            "at": "Wed Dec 30 12:01:52 +0800 2026",
-            "comments": 0,
-            "likes": 1,
-            "reposts": 0,
-            "text": "这个真想要"
-          },
-          {
-            "at": "Mon Dec 21 15:02:08 +0800 2026",
-            "comments": 0,
-            "likes": 0,
-            "reposts": 0,
-            "text": "抽抽抽"
-          }
-        ],
-        "statuses": 466,
-        "uid": "5288395540"
-      },
-      "details": [
-        {
-          "topic": "100808f22777678bb2b92177e5eef09f0d3b07",
-          "ok": true,
-          "msg": "今日已签"
-        },
-        {
-          "topic": "100808b09207f5c299c42708e1badb72c04025",
-          "ok": true,
-          "msg": "今日已签"
-        },
-        {
-          "topic": "10080864fa4b293d6872f97ef841246f78a97c",
-          "ok": true,
-          "msg": "今日已签"
-        },
-        {
-          "topic": "1008082be446577762bb6cec8681f5e2d67d18",
-          "ok": true,
-          "msg": "今日已签"
-        },
-        {
-          "topic": "1008083f23f87ce44741c4da5ef2cae7bb2007",
-          "ok": true,
-          "msg": "今日已签"
-        },
-        {
-          "topic": "1008088d0d930fa23920135c3ffdf942213730",
-          "ok": true,
-          "msg": "今日已签"
-        },
-        {
-          "topic": "100808a2c1c5035b2fa40b7b16d608134b479f",
-          "ok": true,
-          "msg": "今日已签"
-        },
-        {
-          "topic": "10080854850d68e7c5a6c3794a2846fd4ef6d2",
-          "ok": true,
-          "msg": "今日已签"
-        },
-        {
-          "topic": "100808ccb61d96c8f867d4f6c412e95c4f173a",
-          "ok": true,
-          "msg": "今日已签"
-        },
-        {
-          "topic": "100808d96bbd3ef7ab3d40292b68af29bf2670",
-          "ok": true,
-          "msg": "今日已签"
-        },
-        {
-          "topic": "1008087cc78e563453101a530846eb3cb85646",
-          "ok": true,
-          "msg": "今日已签"
-        },
-        {
-          "topic": "1008086fe4707a2b103ee694ce0d0319e62e2e",
-          "ok": true,
-          "msg": "今日已签"
-        },
-        {
-          "topic": "1008085e51bd12e9aa65ff3dab96110bda3bda",
-          "ok": true,
-          "msg": "今日已签"
-        },
-        {
-          "topic": "100808bbe5b45eaadb1e26b60b40e47d5e69c4",
-          "ok": true,
-          "msg": "今日已签"
-        },
-        {
-          "topic": "100808b1230963d85a57330037626e168bf7f3",
-          "ok": true,
-          "msg": "今日已签"
-        },
-        {
-          "topic": "1008088bad3e9dbbeae812151a91a353fad61b",
-          "ok": true,
-          "msg": "今日已签"
-        },
-        {
-          "topic": "10080845d0d69c302484e96bd1c575992a4d4b",
-          "ok": true,
-          "msg": "今日已签"
-        },
-        {
-          "topic": "1008085533e86e324b00a18f5b1816b6d18bec",
-          "ok": true,
-          "msg": "今日已签"
-        },
-        {
-          "topic": "100808b7f78eb50c75bf04548382d593f9ed81",
-          "ok": true,
-          "msg": "今日已签"
-        }
-      ],
-      "nickname": "喂你想干嘛呀"
     },
     {
       "station": "doubao",
