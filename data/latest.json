@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01 22:04:16",
+  "at": "2027-01-01 22:08:20",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -41,7 +41,7 @@
               "source": "desktop"
             }
           ],
-          "remaining": 759.23,
+          "remaining": 749.41,
           "credit_total": 3895.0,
           "credit_expiry_at": 1801276732000,
           "week_progress": [
@@ -77,9 +77,9 @@
             },
             {
               "name": "平台奖励积分",
-              "remaining": 259.23,
+              "remaining": 249.41,
               "total": 3395.0,
-              "used": 3135.77
+              "used": 3145.59
             },
             {
               "name": "模型专属积分",
@@ -308,22 +308,7 @@
           "report": "B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
           "need_refresh": false,
           "profile": {
-            "mid": 33426131,
-            "exp_next": "--",
-            "coins": 122,
             "bcoin": 0,
-            "vip_due_date": 1783785600000,
-            "following": 268,
-            "views": 50,
-            "likes": 1,
-            "videos": 1,
-            "today_exp": 0,
-            "today_tasks": {
-              "login": true,
-              "watch": true,
-              "share": true,
-              "coin": false
-            },
             "exp_log": [
               {
                 "delta": 5,
@@ -356,7 +341,23 @@
                 "time": "2026-12-31 02:50:27"
               }
             ],
-            "unread": 5
+            "exp_next": "--",
+            "follower": 4,
+            "following": 268,
+            "likes": 1,
+            "mid": "33426131",
+            "today_exp": 0,
+            "today_tasks": {
+              "coin": false,
+              "login": true,
+              "share": true,
+              "watch": true
+            },
+            "unread": 5,
+            "videos": 1,
+            "views": 50,
+            "vip": "",
+            "vip_due_date": 1783785600000
           },
           "reward_after": {
             "login": true,
@@ -371,7 +372,59 @@
             "coins": 0
           }
         }
-      ]
+      ],
+      "profile": {
+        "bcoin": 0,
+        "exp_log": [
+          {
+            "delta": 5,
+            "reason": "分享视频奖励",
+            "time": "2027-01-01 10:47:23"
+          },
+          {
+            "delta": 5,
+            "reason": "登录奖励",
+            "time": "2027-01-01 10:47:23"
+          },
+          {
+            "delta": 5,
+            "reason": "观看视频奖励",
+            "time": "2027-01-01 10:47:23"
+          },
+          {
+            "delta": 5,
+            "reason": "观看视频奖励",
+            "time": "2026-12-31 02:50:27"
+          },
+          {
+            "delta": 5,
+            "reason": "登录奖励",
+            "time": "2026-12-31 02:50:27"
+          },
+          {
+            "delta": 5,
+            "reason": "分享视频奖励",
+            "time": "2026-12-31 02:50:27"
+          }
+        ],
+        "exp_next": "--",
+        "follower": 4,
+        "following": 268,
+        "likes": 1,
+        "mid": "33426131",
+        "today_exp": 0,
+        "today_tasks": {
+          "coin": false,
+          "login": true,
+          "share": true,
+          "watch": true
+        },
+        "unread": 5,
+        "videos": 1,
+        "views": 50,
+        "vip": "",
+        "vip_due_date": 1783785600000
+      }
     },
     {
       "station": "weibo",
@@ -516,30 +569,30 @@
         }
       ],
       "profile": {
-        "uid": "5288395540",
+        "credit": "阳光信用较好",
         "followers": 46,
         "following": 164,
-        "statuses": 466,
-        "mbrank": 1,
-        "location": "陕西 西安",
-        "credit": "阳光信用较好",
         "ip": "河南",
+        "location": "陕西 西安",
+        "mbrank": 1,
         "recent": [
           {
-            "text": "这个真想要",
             "at": "Wed Dec 30 12:01:52 +0800 2026",
-            "likes": 1,
             "comments": 0,
-            "reposts": 0
+            "likes": 1,
+            "reposts": 0,
+            "text": "这个真想要"
           },
           {
-            "text": "抽抽抽",
             "at": "Mon Dec 21 15:02:08 +0800 2026",
-            "likes": 0,
             "comments": 0,
-            "reposts": 0
+            "likes": 0,
+            "reposts": 0,
+            "text": "抽抽抽"
           }
-        ]
+        ],
+        "statuses": 466,
+        "uid": "5288395540"
       },
       "details": [
         {
@@ -637,14 +690,15 @@
           "ok": true,
           "msg": "今日已签"
         }
-      ]
+      ],
+      "nickname": "喂你想干嘛呀"
     },
     {
       "station": "doubao",
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798811853199,
+      "snapshot_at": 1798812232398,
       "accounts": [
         {
           "name": "雷小号",
@@ -694,7 +748,8 @@
               "threshold": 500,
               "title": "累计获得 500 点额度"
             }
-          ]
+          ],
+          "tasks": []
         },
         {
           "name": "我爱计算机",
@@ -739,7 +794,8 @@
               "threshold": 500,
               "title": "累计获得 500 点额度"
             }
-          ]
+          ],
+          "tasks": []
         }
       ]
     }
