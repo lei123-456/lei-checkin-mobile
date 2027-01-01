@@ -1,119 +1,138 @@
 {
- "updated_at": 1798524949325,
- "list": [
-  {
-   "id": "100808d96bbd3ef7ab3d40292b68af29bf2670",
-   "name": "斩虍",
-   "level": 3,
-   "streak": 1
-  },
-  {
-   "id": "100808f22777678bb2b92177e5eef09f0d3b07",
-   "name": "无畏契约",
-   "level": 3,
-   "streak": 1
-  },
-  {
-   "id": "100808b09207f5c299c42708e1badb72c04025",
-   "name": "vivo",
-   "level": 3,
-   "streak": 1
-  },
-  {
-   "id": "1008087cc78e563453101a530846eb3cb85646",
-   "name": "数码闲聊站",
-   "level": 2,
-   "streak": 1
-  },
-  {
-   "id": "10080864fa4b293d6872f97ef841246f78a97c",
-   "name": "三角洲行动",
-   "level": 2,
-   "streak": 1
-  },
-  {
-   "id": "1008086fe4707a2b103ee694ce0d0319e62e2e",
-   "name": "李小友超话",
-   "level": 1,
-   "streak": 1
-  },
-  {
-   "id": "1008085e51bd12e9aa65ff3dab96110bda3bda",
-   "name": "小米科技",
-   "level": 1,
-   "streak": 1
-  },
-  {
-   "id": "100808bbe5b45eaadb1e26b60b40e47d5e69c4",
-   "name": "小白测评",
-   "level": 1,
-   "streak": 1
-  },
-  {
-   "id": "100808b1230963d85a57330037626e168bf7f3",
-   "name": "Redmi",
-   "level": 1,
-   "streak": 1
-  },
-  {
-   "id": "1008088bad3e9dbbeae812151a91a353fad61b",
-   "name": "皇室战争",
-   "level": 1,
-   "streak": 1
-  },
-  {
-   "id": "10080845d0d69c302484e96bd1c575992a4d4b",
-   "name": "部落冲突",
-   "level": 1,
-   "streak": 1
-  },
-  {
-   "id": "1008085533e86e324b00a18f5b1816b6d18bec",
-   "name": "卢伟冰",
-   "level": 1,
-   "streak": 1
-  },
-  {
-   "id": "1008082be446577762bb6cec8681f5e2d67d18",
-   "name": "小米",
-   "level": 1,
-   "streak": 1
-  },
-  {
-   "id": "1008083f23f87ce44741c4da5ef2cae7bb2007",
-   "name": "永劫无间",
-   "level": 1,
-   "streak": 1
-  },
-  {
-   "id": "1008088d0d930fa23920135c3ffdf942213730",
-   "name": "腾讯游戏",
-   "level": 1,
-   "streak": 1
-  },
-  {
-   "id": "100808a2c1c5035b2fa40b7b16d608134b479f",
-   "name": "中原科技学院",
-   "level": 1,
-   "streak": 1
-  },
-  {
-   "id": "10080854850d68e7c5a6c3794a2846fd4ef6d2",
-   "name": "王者荣耀体验服",
-   "level": 1,
-   "streak": 1
-  },
-  {
-   "id": "100808b7f78eb50c75bf04548382d593f9ed81",
-   "name": "不是陈泽",
-   "level": null,
-   "streak": 1
-  },
-  {
-   "id": "100808ccb61d96c8f867d4f6c412e95c4f173a",
-   "name": "王者荣耀",
-   "level": null,
-   "streak": 1
-  }
- ]
+  "updated_at": 1798773090987,
+  "list": [
+    {
+      "id": "100808f22777678bb2b92177e5eef09f0d3b07",
+      "name": "无畏契约",
+      "level": 4,
+      "level_label": "白银3",
+      "streak": 4
+    },
+    {
+      "id": "100808b09207f5c299c42708e1badb72c04025",
+      "name": "vivo",
+      "level": 4,
+      "level_label": "白银3",
+      "streak": 4
+    },
+    {
+      "id": "10080864fa4b293d6872f97ef841246f78a97c",
+      "name": "三角洲行动",
+      "level": 3,
+      "level_label": "白银2",
+      "streak": 4
+    },
+    {
+      "id": "1008082be446577762bb6cec8681f5e2d67d18",
+      "name": "小米",
+      "level": 2,
+      "level_label": "白银1",
+      "streak": 4
+    },
+    {
+      "id": "1008083f23f87ce44741c4da5ef2cae7bb2007",
+      "name": "永劫无间",
+      "level": 1,
+      "level_label": "初级",
+      "streak": 4
+    },
+    {
+      "id": "1008088d0d930fa23920135c3ffdf942213730",
+      "name": "腾讯游戏",
+      "level": 1,
+      "level_label": "初级",
+      "streak": 4
+    },
+    {
+      "id": "100808a2c1c5035b2fa40b7b16d608134b479f",
+      "name": "中原科技学院",
+      "level": 1,
+      "level_label": "初级",
+      "streak": 4
+    },
+    {
+      "id": "10080854850d68e7c5a6c3794a2846fd4ef6d2",
+      "name": "王者荣耀体验服",
+      "level": 1,
+      "level_label": "初级",
+      "streak": 4
+    },
+    {
+      "id": "100808ccb61d96c8f867d4f6c412e95c4f173a",
+      "name": "王者荣耀",
+      "level": 11,
+      "level_label": "钻石1",
+      "streak": 4
+    },
+    {
+      "id": "100808d96bbd3ef7ab3d40292b68af29bf2670",
+      "name": "斩虍",
+      "level": 4,
+      "level_label": "白银3",
+      "streak": 49
+    },
+    {
+      "id": "1008087cc78e563453101a530846eb3cb85646",
+      "name": "数码闲聊站",
+      "level": 3,
+      "level_label": "白银2",
+      "streak": 49
+    },
+    {
+      "id": "1008086fe4707a2b103ee694ce0d0319e62e2e",
+      "name": "李小友超话",
+      "level": 1,
+      "level_label": "初级",
+      "streak": 49
+    },
+    {
+      "id": "1008085e51bd12e9aa65ff3dab96110bda3bda",
+      "name": "小米科技",
+      "level": 1,
+      "level_label": "初级",
+      "streak": 49
+    },
+    {
+      "id": "100808bbe5b45eaadb1e26b60b40e47d5e69c4",
+      "name": "小白测评",
+      "level": 1,
+      "level_label": "初级",
+      "streak": 49
+    },
+    {
+      "id": "100808b1230963d85a57330037626e168bf7f3",
+      "name": "Redmi",
+      "level": 1,
+      "level_label": "初级",
+      "streak": 49
+    },
+    {
+      "id": "1008088bad3e9dbbeae812151a91a353fad61b",
+      "name": "皇室战争",
+      "level": 1,
+      "level_label": "初级",
+      "streak": 49
+    },
+    {
+      "id": "10080845d0d69c302484e96bd1c575992a4d4b",
+      "name": "部落冲突",
+      "level": 1,
+      "level_label": "初级",
+      "streak": 49
+    },
+    {
+      "id": "1008085533e86e324b00a18f5b1816b6d18bec",
+      "name": "卢伟冰",
+      "level": 1,
+      "level_label": "初级",
+      "streak": 49
+    },
+    {
+      "id": "100808b7f78eb50c75bf04548382d593f9ed81",
+      "name": "不是陈泽",
+      "level": 11,
+      "level_label": "钻石1",
+      "streak": 49
+    }
+  ]
 }
