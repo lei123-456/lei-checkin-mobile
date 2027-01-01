@@ -1,5 +1,673 @@
 [
   {
+    "at": "2027-01-01 22:08:20",
+    "ok": true,
+    "source": "github-actions",
+    "alerts": [],
+    "stations": [
+      {
+        "station": "workbuddy",
+        "ok": true,
+        "report": "WorkBuddy：雷豪 今日旅行名额已用完；沐尘 今日旅行名额已用完",
+        "accounts": [
+          {
+            "name": "雷豪",
+            "ok": true,
+            "result": "ALREADY",
+            "report": "今日旅行名额已用完",
+            "streak_days": 15,
+            "total_credits": 1500,
+            "free_models": [
+              {
+                "id": "hy4.1-flash",
+                "name": "Hy4.1 flash",
+                "status": "exhausted",
+                "used_percent": 100,
+                "reset_at": 1798886810,
+                "source": "desktop"
+              },
+              {
+                "id": "deepseek-v4.1-flash",
+                "name": "DeepSeek-V4.1-Flash",
+                "status": "authorized",
+                "used_percent": 100,
+                "reset_at": 1798865677
+              },
+              {
+                "id": "glm-5.3-flash",
+                "name": "GLM-5.3-Flash",
+                "status": "exhausted",
+                "used_percent": 100,
+                "reset_at": 1798886810,
+                "source": "desktop"
+              }
+            ],
+            "remaining": 749.41,
+            "credit_total": 3895.0,
+            "credit_expiry_at": 1801276732000,
+            "week_progress": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "week_checkin_days": 0,
+            "tomorrow_credit": 100,
+            "activity_end_time": "2027-12-31 23:59:59",
+            "credit_groups": [
+              {
+                "name": "套餐基础积分",
+                "remaining": 500.0,
+                "total": 500.0,
+                "used": 0.0
+              },
+              {
+                "name": "套餐赠送积分",
+                "remaining": 0.0,
+                "total": 0.0,
+                "used": 0.0
+              },
+              {
+                "name": "购买积分",
+                "remaining": 0.0,
+                "total": 0.0,
+                "used": 0.0
+              },
+              {
+                "name": "平台奖励积分",
+                "remaining": 249.41,
+                "total": 3395.0,
+                "used": 3145.59
+              },
+              {
+                "name": "模型专属积分",
+                "remaining": 0.0,
+                "total": 0.0,
+                "used": 0.0
+              }
+            ],
+            "buddy": {
+              "name": "暴富喵",
+              "rarity": "UR",
+              "soul_desc": "清醒务实，搞钱目标感极强：拥有极强职场判断力，能精准抓住项目、流量、升职机遇，从不内耗、不纠结无效人际关系。”",
+              "thumbnail_url": "https://download.codebuddy.cn/growth-plan/ce213474871e88c6.png",
+              "collected": 4,
+              "buddies": [
+                {
+                  "name": "量子喵",
+                  "rarity": "R",
+                  "acquired_at": "2026-12-27T11:41:40+08:00",
+                  "current_buddy": false
+                },
+                {
+                  "name": "镜头喵",
+                  "rarity": "R",
+                  "acquired_at": "2026-12-15T18:59:56+08:00",
+                  "current_buddy": false
+                },
+                {
+                  "name": "暴富喵",
+                  "rarity": "UR",
+                  "acquired_at": "2026-12-15T18:59:48+08:00",
+                  "current_buddy": true
+                },
+                {
+                  "name": "斜杠喵",
+                  "rarity": "R",
+                  "acquired_at": "2026-12-15T18:01:19+08:00",
+                  "current_buddy": false
+                }
+              ],
+              "total": 23
+            },
+            "invite": {
+              "code": "tyvsko5zhhtly8",
+              "invite_count": 0,
+              "valid_invite_count": 0,
+              "total_credits": 0,
+              "inviter_reward_credits": 50,
+              "max_invite_count": 0,
+              "cap_reached": false
+            },
+            "ambassador": false,
+            "growth_tasks": [
+              {
+                "title": "关注「腾讯 WorkBuddy」公众号与视频号",
+                "reward_credit": 50,
+                "reward_energy": 5,
+                "status": "claimed"
+              },
+              {
+                "title": "体验 WorkBuddy 「发现应用」",
+                "reward_credit": 50,
+                "reward_energy": 5,
+                "status": "claimed"
+              },
+              {
+                "title": "领取一只 Buddy",
+                "reward_credit": 300,
+                "reward_energy": 8,
+                "status": "claimed"
+              }
+            ]
+          },
+          {
+            "name": "沐尘",
+            "ok": true,
+            "result": "ALREADY",
+            "report": "今日旅行名额已用完",
+            "streak_days": 8,
+            "total_credits": 800,
+            "free_models": [
+              {
+                "id": "hy4.1-flash",
+                "name": "Hy4.1 flash",
+                "status": "exhausted",
+                "used_percent": 100,
+                "reset_at": 1798886810,
+                "source": "desktop"
+              },
+              {
+                "id": "deepseek-v4.1-flash",
+                "name": "DeepSeek-V4.1-Flash",
+                "status": "exhausted",
+                "used_percent": 100,
+                "reset_at": 1798858499,
+                "source": "desktop"
+              },
+              {
+                "id": "glm-5.3-flash",
+                "name": "GLM-5.3-Flash",
+                "status": "exhausted",
+                "used_percent": 100,
+                "reset_at": 1798861274,
+                "source": "desktop"
+              }
+            ],
+            "remaining": 814.39,
+            "credit_total": 3064.0,
+            "credit_expiry_at": 1799294893000,
+            "week_progress": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "week_checkin_days": 0,
+            "tomorrow_credit": 100,
+            "activity_end_time": "2027-12-31 23:59:59",
+            "credit_groups": [
+              {
+                "name": "套餐基础积分",
+                "remaining": 500.0,
+                "total": 500.0,
+                "used": 0.0
+              },
+              {
+                "name": "套餐赠送积分",
+                "remaining": 0.0,
+                "total": 0.0,
+                "used": 0.0
+              },
+              {
+                "name": "购买积分",
+                "remaining": 0.0,
+                "total": 0.0,
+                "used": 0.0
+              },
+              {
+                "name": "平台奖励积分",
+                "remaining": 314.39,
+                "total": 2564.0,
+                "used": 2249.61
+              },
+              {
+                "name": "模型专属积分",
+                "remaining": 0.0,
+                "total": 0.0,
+                "used": 0.0
+              }
+            ],
+            "buddy": {
+              "name": "星际喵",
+              "personality": "愿景探索者",
+              "rarity": "SR",
+              "soul_desc": "身穿白色宇航服，透明面罩下是专注的眼神，脚边插着猫爪旗帜。勇于探索未知领域，把 AI 的边界不断外推。",
+              "thumbnail_url": "https://acc-1258344699.cos.accelerate.myqcloud.com/web/usercenter/activity/GrowthSpace/BuddyCats/xingji-miao.png",
+              "collected": 3,
+              "buddies": [
+                {
+                  "name": "设计喵",
+                  "rarity": "R",
+                  "acquired_at": "2026-12-30T12:00:12+08:00",
+                  "current_buddy": false
+                },
+                {
+                  "name": "星际喵",
+                  "rarity": "SR",
+                  "acquired_at": "2026-12-28T18:41:46+08:00",
+                  "current_buddy": true
+                },
+                {
+                  "name": "档案喵",
+                  "rarity": "R",
+                  "acquired_at": "2026-12-25T10:04:45+08:00",
+                  "current_buddy": false
+                }
+              ],
+              "total": 23
+            },
+            "invite": {
+              "code": "p5vgag3tj",
+              "invite_count": 0,
+              "valid_invite_count": 0,
+              "total_credits": 0,
+              "inviter_reward_credits": 50,
+              "max_invite_count": 0,
+              "cap_reached": false
+            },
+            "ambassador": false,
+            "growth_tasks": [
+              {
+                "title": "关注「腾讯 WorkBuddy」公众号与视频号",
+                "reward_credit": 50,
+                "reward_energy": 5,
+                "status": "claimed"
+              },
+              {
+                "title": "体验 WorkBuddy 「发现应用」",
+                "reward_credit": 50,
+                "reward_energy": 5,
+                "status": "claimed"
+              },
+              {
+                "title": "领取一只 Buddy",
+                "reward_credit": 300,
+                "reward_energy": 8,
+                "status": "claimed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "station": "bilibili",
+        "ok": true,
+        "report": "B站：本机B站 B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
+        "accounts": [
+          {
+            "name": "本机B站",
+            "nickname": "红才帮帮主",
+            "ok": true,
+            "result": "OK",
+            "report": "B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
+            "need_refresh": false,
+            "profile": {
+              "bcoin": 0,
+              "exp_log": [
+                {
+                  "delta": 5,
+                  "reason": "分享视频奖励",
+                  "time": "2027-01-01 10:47:23"
+                },
+                {
+                  "delta": 5,
+                  "reason": "登录奖励",
+                  "time": "2027-01-01 10:47:23"
+                },
+                {
+                  "delta": 5,
+                  "reason": "观看视频奖励",
+                  "time": "2027-01-01 10:47:23"
+                },
+                {
+                  "delta": 5,
+                  "reason": "观看视频奖励",
+                  "time": "2026-12-31 02:50:27"
+                },
+                {
+                  "delta": 5,
+                  "reason": "登录奖励",
+                  "time": "2026-12-31 02:50:27"
+                },
+                {
+                  "delta": 5,
+                  "reason": "分享视频奖励",
+                  "time": "2026-12-31 02:50:27"
+                }
+              ],
+              "exp_next": "--",
+              "follower": 4,
+              "following": 268,
+              "likes": 1,
+              "mid": "33426131",
+              "today_exp": 0,
+              "today_tasks": {
+                "coin": false,
+                "login": true,
+                "share": true,
+                "watch": true
+              },
+              "unread": 5,
+              "videos": 1,
+              "views": 50,
+              "vip": "",
+              "vip_due_date": 1783785600000
+            },
+            "reward_after": {
+              "login": true,
+              "watch": true,
+              "share": true,
+              "coins": 0
+            },
+            "reward_before": {
+              "login": true,
+              "watch": true,
+              "share": true,
+              "coins": 0
+            }
+          }
+        ],
+        "profile": {
+          "bcoin": 0,
+          "exp_log": [
+            {
+              "delta": 5,
+              "reason": "分享视频奖励",
+              "time": "2027-01-01 10:47:23"
+            },
+            {
+              "delta": 5,
+              "reason": "登录奖励",
+              "time": "2027-01-01 10:47:23"
+            },
+            {
+              "delta": 5,
+              "reason": "观看视频奖励",
+              "time": "2027-01-01 10:47:23"
+            },
+            {
+              "delta": 5,
+              "reason": "观看视频奖励",
+              "time": "2026-12-31 02:50:27"
+            },
+            {
+              "delta": 5,
+              "reason": "登录奖励",
+              "time": "2026-12-31 02:50:27"
+            },
+            {
+              "delta": 5,
+              "reason": "分享视频奖励",
+              "time": "2026-12-31 02:50:27"
+            }
+          ],
+          "exp_next": "--",
+          "follower": 4,
+          "following": 268,
+          "likes": 1,
+          "mid": "33426131",
+          "today_exp": 0,
+          "today_tasks": {
+            "coin": false,
+            "login": true,
+            "share": true,
+            "watch": true
+          },
+          "unread": 5,
+          "videos": 1,
+          "views": 50,
+          "vip": "",
+          "vip_due_date": 1783785600000
+        }
+      },
+      {
+        "station": "weibo",
+        "ok": true,
+        "result": "OK",
+        "report": "微博超话：19/19 个已签/成功",
+        "signed": 19,
+        "total": 19,
+        "profile": {
+          "credit": "阳光信用较好",
+          "followers": 46,
+          "following": 164,
+          "ip": "河南",
+          "location": "陕西 西安",
+          "mbrank": 1,
+          "recent": [
+            {
+              "at": "Wed Dec 30 12:01:52 +0800 2026",
+              "comments": 0,
+              "likes": 1,
+              "reposts": 0,
+              "text": "这个真想要"
+            },
+            {
+              "at": "Mon Dec 21 15:02:08 +0800 2026",
+              "comments": 0,
+              "likes": 0,
+              "reposts": 0,
+              "text": "抽抽抽"
+            }
+          ],
+          "statuses": 466,
+          "uid": "5288395540"
+        },
+        "details": [
+          {
+            "topic": "100808f22777678bb2b92177e5eef09f0d3b07",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "100808b09207f5c299c42708e1badb72c04025",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "10080864fa4b293d6872f97ef841246f78a97c",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "1008082be446577762bb6cec8681f5e2d67d18",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "1008083f23f87ce44741c4da5ef2cae7bb2007",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "1008088d0d930fa23920135c3ffdf942213730",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "100808a2c1c5035b2fa40b7b16d608134b479f",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "10080854850d68e7c5a6c3794a2846fd4ef6d2",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "100808ccb61d96c8f867d4f6c412e95c4f173a",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "100808d96bbd3ef7ab3d40292b68af29bf2670",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "1008087cc78e563453101a530846eb3cb85646",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "1008086fe4707a2b103ee694ce0d0319e62e2e",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "1008085e51bd12e9aa65ff3dab96110bda3bda",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "100808bbe5b45eaadb1e26b60b40e47d5e69c4",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "100808b1230963d85a57330037626e168bf7f3",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "1008088bad3e9dbbeae812151a91a353fad61b",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "10080845d0d69c302484e96bd1c575992a4d4b",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "1008085533e86e324b00a18f5b1816b6d18bec",
+            "ok": true,
+            "msg": "今日已签"
+          },
+          {
+            "topic": "100808b7f78eb50c75bf04548382d593f9ed81",
+            "ok": true,
+            "msg": "今日已签"
+          }
+        ],
+        "nickname": "喂你想干嘛呀"
+      },
+      {
+        "station": "doubao",
+        "ok": true,
+        "result": "STATUS_ONLY",
+        "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
+        "snapshot_at": 1798812232398,
+        "accounts": [
+          {
+            "name": "雷小号",
+            "plan": "免费体验",
+            "state": "ready",
+            "available": true,
+            "checkin_status": "",
+            "last_checkin_at": 1798796113422,
+            "quota_items": [
+              {
+                "balance": 3242,
+                "expires_at": 1801045584247,
+                "label": "可用额度",
+                "type": 0,
+                "unit": "credits",
+                "view": "剩 3242 额度"
+              },
+              {
+                "expires_at": 1801045584247,
+                "label": "套餐",
+                "view": "剩 2142 额度"
+              },
+              {
+                "expires_at": 1801045587396,
+                "label": "赠送",
+                "view": "剩 1100 额度"
+              }
+            ],
+            "quota_expiry_at": 1801045584247,
+            "earned_amount": 1100,
+            "milestones": [
+              {
+                "done": false,
+                "reward": 1300,
+                "threshold": 5000,
+                "title": "累计获得 5000 点额度"
+              },
+              {
+                "done": false,
+                "reward": 500,
+                "threshold": 2000,
+                "title": "累计获得 2000 点额度"
+              },
+              {
+                "done": true,
+                "reward": 200,
+                "threshold": 500,
+                "title": "累计获得 500 点额度"
+              }
+            ],
+            "tasks": []
+          },
+          {
+            "name": "我爱计算机",
+            "plan": "学生免费版",
+            "state": "ready",
+            "available": true,
+            "checkin_status": "",
+            "last_checkin_at": 1798795006716,
+            "quota_items": [
+              {
+                "balance": 928,
+                "expires_at": 1800943304032,
+                "label": "可用额度",
+                "type": 0,
+                "unit": "credits",
+                "view": "剩 928 额度"
+              },
+              {
+                "expires_at": 1800943304032,
+                "label": "赠送",
+                "view": "剩 928 额度"
+              }
+            ],
+            "quota_expiry_at": 1800943304032,
+            "earned_amount": 11500,
+            "milestones": [
+              {
+                "done": true,
+                "reward": 1300,
+                "threshold": 5000,
+                "title": "累计获得 5000 点额度"
+              },
+              {
+                "done": true,
+                "reward": 500,
+                "threshold": 2000,
+                "title": "累计获得 2000 点额度"
+              },
+              {
+                "done": true,
+                "reward": 200,
+                "threshold": 500,
+                "title": "累计获得 500 点额度"
+              }
+            ],
+            "tasks": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "at": "2027-01-01 22:04:16",
     "ok": true,
     "source": "github-actions",
