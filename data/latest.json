@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01 17:18:05",
+  "at": "2027-01-01 17:56:22",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -64,10 +64,10 @@
             "coins": null
           },
           "reward_before": {
-            "login": null,
-            "watch": null,
-            "share": null,
-            "coins": null
+            "login": true,
+            "watch": true,
+            "share": true,
+            "coins": 0
           }
         }
       ]
@@ -317,7 +317,7 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798794878587,
+      "snapshot_at": 1798797005096,
       "accounts": [
         {
           "name": "雷小号",
@@ -325,7 +325,7 @@
           "state": "ready",
           "available": true,
           "checkin_status": "",
-          "last_checkin_at": 1798782438389,
+          "last_checkin_at": 1798796113422,
           "quota_items": [
             {
               "label": "每月",
@@ -348,7 +348,7 @@
           "state": "ready",
           "available": true,
           "checkin_status": "",
-          "last_checkin_at": 1798781944703,
+          "last_checkin_at": 1798795006716,
           "quota_items": [
             {
               "label": "奖励额度",
