@@ -1,25 +1,16 @@
 {
-  "at": "2027-01-01 12:11:25",
-  "ok": false,
+  "at": "2027-01-01 12:59:53",
+  "ok": true,
   "source": "github-actions",
-  "alerts": [
-    "workbuddy：雷豪（登录态已失效（续期接口不可用），请重新登录该账号并更新 WB_ACCOUNTS_JSON）"
-  ],
+  "alerts": [],
   "stations": [
     {
       "station": "workbuddy",
-      "ok": false,
-      "report": "WorkBuddy：雷豪 登录态已失效（续期接口不可用），请重新登录该账号并更新 WB_ACCOUNTS_JSON；沐尘 Buddy 旅行中",
+      "ok": true,
+      "report": "WorkBuddy：雷豪 Buddy 旅行中",
       "accounts": [
         {
           "name": "雷豪",
-          "ok": false,
-          "result": "AUTH_EXPIRED",
-          "report": "登录态已失效（续期接口不可用），请重新登录该账号并更新 WB_ACCOUNTS_JSON",
-          "need_refresh": true
-        },
-        {
-          "name": "沐尘",
           "ok": true,
           "result": "ALREADY",
           "report": "Buddy 旅行中",
@@ -31,21 +22,21 @@
               "name": "Hy4.1 flash",
               "status": "normal",
               "used_percent": 0,
-              "reset_at": null
+              "reset_at": 1798859239
             },
             {
               "id": "deepseek-v4.1-flash",
               "name": "DeepSeek-V4.1-Flash",
-              "status": "pending_auth",
-              "used_percent": 100,
-              "reset_at": 1798858499
+              "status": "normal",
+              "used_percent": 4,
+              "reset_at": 1798865677
             },
             {
               "id": "glm-5.3-flash",
               "name": "GLM-5.3-Flash",
               "status": "normal",
-              "used_percent": 31,
-              "reset_at": 1798861274
+              "used_percent": 0,
+              "reset_at": null
             }
           ]
         }
