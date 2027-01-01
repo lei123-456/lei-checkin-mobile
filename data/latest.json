@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01 21:08:35",
+  "at": "2027-01-01 21:20:29",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -21,7 +21,7 @@
               "id": "hy4.1-flash",
               "name": "Hy4.1 flash",
               "status": "normal",
-              "used_percent": 60,
+              "used_percent": 83,
               "reset_at": 1798859239
             },
             {
@@ -302,6 +302,49 @@
           "result": "OK",
           "report": "B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
           "need_refresh": false,
+          "profile": {
+            "mid": 33426131,
+            "exp_next": "--",
+            "bcoin": 0,
+            "vip_due_date": 1783785600000,
+            "following": 268,
+            "views": 50,
+            "likes": 1,
+            "videos": 1,
+            "today_exp": 0,
+            "exp_log": [
+              {
+                "delta": 5,
+                "reason": "分享视频奖励",
+                "time": "2027-01-01 10:47:23"
+              },
+              {
+                "delta": 5,
+                "reason": "登录奖励",
+                "time": "2027-01-01 10:47:23"
+              },
+              {
+                "delta": 5,
+                "reason": "观看视频奖励",
+                "time": "2027-01-01 10:47:23"
+              },
+              {
+                "delta": 5,
+                "reason": "分享视频奖励",
+                "time": "2026-12-31 02:50:27"
+              },
+              {
+                "delta": 5,
+                "reason": "观看视频奖励",
+                "time": "2026-12-31 02:50:27"
+              },
+              {
+                "delta": 5,
+                "reason": "登录奖励",
+                "time": "2026-12-31 02:50:27"
+              }
+            ]
+          },
           "reward_after": {
             "login": true,
             "watch": true,
@@ -459,6 +502,30 @@
           "streak": 49
         }
       ],
+      "profile": {
+        "uid": "5288395540",
+        "followers": 46,
+        "following": 164,
+        "statuses": 466,
+        "mbrank": 1,
+        "location": "陕西 西安",
+        "credit": "阳光信用较好",
+        "ip": "河南",
+        "recent": [
+          {
+            "text": "这个真想要",
+            "at": "Wed Dec 30 12:01:52 +0800 2026",
+            "likes": 1,
+            "comments": 0
+          },
+          {
+            "text": "抽抽抽",
+            "at": "Mon Dec 21 15:02:08 +0800 2026",
+            "likes": 0,
+            "comments": 0
+          }
+        ]
+      },
       "details": [
         {
           "topic": "100808f22777678bb2b92177e5eef09f0d3b07",
@@ -562,7 +629,7 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798808692850,
+      "snapshot_at": 1798809373972,
       "accounts": [
         {
           "name": "雷小号",
