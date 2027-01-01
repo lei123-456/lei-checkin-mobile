@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01 16:06:57",
+  "at": "2027-01-01 16:11:05",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -35,10 +35,13 @@
               "id": "glm-5.3-flash",
               "name": "GLM-5.3-Flash",
               "status": "normal",
-              "used_percent": 45,
+              "used_percent": 48,
               "reset_at": 1798872203
             }
-          ]
+          ],
+          "remaining": 822.0,
+          "credit_total": 3895.0,
+          "credit_expiry_at": 1799214071000
         }
       ]
     },
@@ -61,10 +64,10 @@
             "coins": 0
           },
           "reward_before": {
-            "login": null,
-            "watch": null,
-            "share": null,
-            "coins": null
+            "login": true,
+            "watch": true,
+            "share": true,
+            "coins": 0
           }
         }
       ]
@@ -314,12 +317,45 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
+      "snapshot_at": 1798790732105,
       "accounts": [
         {
-          "name": "雷小号"
+          "name": "雷小号",
+          "plan": "免费体验",
+          "state": "ready",
+          "available": true,
+          "checkin_status": "",
+          "last_checkin_at": 1798782438389,
+          "quota_items": [
+            {
+              "label": "每月",
+              "type": 4,
+              "used": 0,
+              "view": "已用 0%"
+            },
+            {
+              "balance": 700,
+              "label": "奖励额度",
+              "type": 3,
+              "unit": "credits",
+              "view": "剩 700 额度"
+            }
+          ]
         },
         {
-          "name": "我爱计算机"
+          "name": "我爱计算机",
+          "plan": "学生免费版",
+          "state": "ready",
+          "available": true,
+          "checkin_status": "",
+          "last_checkin_at": 1798781944703,
+          "quota_items": [
+            {
+              "label": "奖励额度",
+              "type": 3,
+              "view": "余额待同步"
+            }
+          ]
         }
       ]
     }
