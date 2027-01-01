@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01 18:42:27",
+  "at": "2027-01-01 19:08:07",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -55,8 +55,8 @@
               "id": "hy4.1-flash",
               "name": "Hy4.1 flash",
               "status": "normal",
-              "used_percent": 0,
-              "reset_at": null
+              "used_percent": 25,
+              "reset_at": 1798886810
             },
             {
               "id": "deepseek-v4.1-flash",
@@ -92,10 +92,10 @@
           "report": "B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
           "need_refresh": false,
           "reward_after": {
-            "login": true,
-            "watch": true,
-            "share": true,
-            "coins": 0
+            "login": null,
+            "watch": null,
+            "share": null,
+            "coins": null
           },
           "reward_before": {
             "login": true,
@@ -351,7 +351,7 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798799746556,
+      "snapshot_at": 1798801300195,
       "accounts": [
         {
           "name": "雷小号",
@@ -368,11 +368,9 @@
               "view": "已用 0%"
             },
             {
-              "balance": 700,
               "label": "奖励额度",
               "type": 3,
-              "unit": "credits",
-              "view": "剩 700 额度"
+              "view": "余额待同步"
             }
           ]
         },
