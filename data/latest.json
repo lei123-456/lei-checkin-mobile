@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01 19:38:21",
+  "at": "2027-01-01 19:52:31",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -41,7 +41,51 @@
           ],
           "remaining": 822.0,
           "credit_total": 3895.0,
-          "credit_expiry_at": 1799214071000
+          "credit_expiry_at": 1799214071000,
+          "week_progress": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "week_checkin_days": 0,
+          "tomorrow_credit": 100,
+          "activity_end_time": "2027-12-31 23:59:59",
+          "credit_groups": [
+            {
+              "name": "套餐基础积分",
+              "remaining": 500.0,
+              "total": 500.0,
+              "used": 0.0
+            },
+            {
+              "name": "套餐赠送积分",
+              "remaining": 0.0,
+              "total": 0.0,
+              "used": 0.0
+            },
+            {
+              "name": "购买积分",
+              "remaining": 0.0,
+              "total": 0.0,
+              "used": 0.0
+            },
+            {
+              "name": "平台奖励积分",
+              "remaining": 322.0,
+              "total": 3395.0,
+              "used": 3073.0
+            },
+            {
+              "name": "模型专属积分",
+              "remaining": 0.0,
+              "total": 0.0,
+              "used": 0.0
+            }
+          ]
         },
         {
           "name": "沐尘",
@@ -55,7 +99,7 @@
               "id": "hy4.1-flash",
               "name": "Hy4.1 flash",
               "status": "normal",
-              "used_percent": 40,
+              "used_percent": 76,
               "reset_at": 1798886810
             },
             {
@@ -75,7 +119,51 @@
           ],
           "remaining": 814.39,
           "credit_total": 3064.0,
-          "credit_expiry_at": 1799294893000
+          "credit_expiry_at": 1799294893000,
+          "week_progress": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "week_checkin_days": 0,
+          "tomorrow_credit": 100,
+          "activity_end_time": "2027-12-31 23:59:59",
+          "credit_groups": [
+            {
+              "name": "套餐基础积分",
+              "remaining": 500.0,
+              "total": 500.0,
+              "used": 0.0
+            },
+            {
+              "name": "套餐赠送积分",
+              "remaining": 0.0,
+              "total": 0.0,
+              "used": 0.0
+            },
+            {
+              "name": "购买积分",
+              "remaining": 0.0,
+              "total": 0.0,
+              "used": 0.0
+            },
+            {
+              "name": "平台奖励积分",
+              "remaining": 314.39,
+              "total": 2564.0,
+              "used": 2249.61
+            },
+            {
+              "name": "模型专属积分",
+              "remaining": 0.0,
+              "total": 0.0,
+              "used": 0.0
+            }
+          ]
         }
       ]
     },
@@ -351,7 +439,7 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798803144174,
+      "snapshot_at": 1798804054984,
       "accounts": [
         {
           "name": "雷小号",
@@ -363,18 +451,43 @@
           "quota_items": [
             {
               "balance": 3242,
+              "expires_at": 1801045584247,
               "label": "可用额度",
               "type": 0,
               "unit": "credits",
               "view": "剩 3242 额度"
             },
             {
+              "expires_at": 1801045584247,
               "label": "套餐",
               "view": "剩 2142 额度"
             },
             {
+              "expires_at": 1801045587396,
               "label": "赠送",
               "view": "剩 1100 额度"
+            }
+          ],
+          "quota_expiry_at": 1801045584247,
+          "earned_amount": 1100,
+          "milestones": [
+            {
+              "done": false,
+              "reward": 1300,
+              "threshold": 5000,
+              "title": "累计获得 5000 点额度"
+            },
+            {
+              "done": false,
+              "reward": 500,
+              "threshold": 2000,
+              "title": "累计获得 2000 点额度"
+            },
+            {
+              "done": true,
+              "reward": 200,
+              "threshold": 500,
+              "title": "累计获得 500 点额度"
             }
           ]
         },
@@ -388,14 +501,38 @@
           "quota_items": [
             {
               "balance": 928,
+              "expires_at": 1800943304032,
               "label": "可用额度",
               "type": 0,
               "unit": "credits",
               "view": "剩 928 额度"
             },
             {
+              "expires_at": 1800943304032,
               "label": "赠送",
               "view": "剩 928 额度"
+            }
+          ],
+          "quota_expiry_at": 1800943304032,
+          "earned_amount": 11500,
+          "milestones": [
+            {
+              "done": true,
+              "reward": 1300,
+              "threshold": 5000,
+              "title": "累计获得 5000 点额度"
+            },
+            {
+              "done": true,
+              "reward": 500,
+              "threshold": 2000,
+              "title": "累计获得 2000 点额度"
+            },
+            {
+              "done": true,
+              "reward": 200,
+              "threshold": 500,
+              "title": "累计获得 500 点额度"
             }
           ]
         }
