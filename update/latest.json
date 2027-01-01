@@ -1,30 +1,28 @@
 {
   "desktop": {
-    "version": "1.2.7",
+    "version": "1.2.8",
     "url": "update/lei-checkin.exe",
-    "size": 41423872,
-    "notes": "接入 WorkBuddy 成长伙伴图鉴、邀请好友、成长任务、大使身份"
+    "size": 41427456,
+    "notes": "首页/总览精简为核心数据，WorkBuddy 详细页分组折叠，豆包额度到期对齐官网"
   },
   "android": {
-    "versionCode": 117,
-    "versionName": "1.2.5",
+    "versionCode": 119,
+    "versionName": "1.2.7",
     "url": "update/lei-checkin.apk",
-    "size": 2374587,
-    "notes": "WorkBuddy 页新增成长伙伴、邀请好友、成长任务与大使身份"
+    "size": 2375924,
+    "notes": "首页总览精简为剩余积分/额度与到期，WorkBuddy 与豆包详细页分组折叠布局"
   },
-  "updated_at": "2027-01-01 20:13:34",
+  "updated_at": "2027-01-01 20:44:48",
   "highlights": {
     "desktop": [
-      "成长伙伴猫猫图鉴与收集进度",
-      "邀请好友邀请码与奖励积分",
-      "成长任务清单与积分构成",
-      "官方大使身份"
+      "总览仅显示剩余积分/额度与到期",
+      "WorkBuddy 详细分组可折叠",
+      "豆包总览显示真实额度到期"
     ],
     "android": [
-      "成长伙伴猫猫图鉴",
-      "邀请码与奖励积分",
-      "成长任务清单",
-      "官方大使标识"
+      "首页只留核心数字与到期时间",
+      "成长伙伴/邀请/任务归入 WorkBuddy 详细页",
+      "额度明细/里程碑归入豆包详细页"
     ]
   }
 }
