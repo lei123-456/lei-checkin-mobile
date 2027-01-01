@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01 18:38:25",
+  "at": "2027-01-01 18:42:27",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -68,8 +68,8 @@
             {
               "id": "glm-5.3-flash",
               "name": "GLM-5.3-Flash",
-              "status": "normal",
-              "used_percent": 98,
+              "status": "pending_auth",
+              "used_percent": 100,
               "reset_at": 1798861274
             }
           ],
@@ -92,10 +92,10 @@
           "report": "B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
           "need_refresh": false,
           "reward_after": {
-            "login": null,
-            "watch": null,
-            "share": null,
-            "coins": null
+            "login": true,
+            "watch": true,
+            "share": true,
+            "coins": 0
           },
           "reward_before": {
             "login": true,
