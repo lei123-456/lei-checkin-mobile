@@ -1,22 +1,21 @@
 {
-  "at": "2027-01-01 11:11:25",
-  "ok": false,
+  "at": "2027-01-01 11:35:43",
+  "ok": true,
   "source": "github-actions",
-  "alerts": [
-    "workbuddy：雷豪（续期接口不可用（HTTP 404），沿用现有 access_token）"
-  ],
+  "alerts": [],
   "stations": [
     {
       "station": "workbuddy",
-      "ok": false,
-      "report": "WorkBuddy：雷豪 续期接口不可用（HTTP 404），沿用现有 access_token；沐尘 Buddy 旅行中",
+      "ok": true,
+      "report": "WorkBuddy：雷豪 Buddy 旅行中；沐尘 Buddy 旅行中",
       "accounts": [
         {
           "name": "雷豪",
-          "ok": false,
-          "result": "AUTH_EXPIRED",
-          "report": "续期接口不可用（HTTP 404），沿用现有 access_token",
-          "need_refresh": true
+          "ok": true,
+          "result": "ALREADY",
+          "report": "Buddy 旅行中",
+          "streak_days": 1,
+          "total_credits": 100
         },
         {
           "name": "沐尘",
