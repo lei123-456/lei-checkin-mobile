@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01 21:41:15",
+  "at": "2027-01-01 22:04:16",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -41,9 +41,9 @@
               "source": "desktop"
             }
           ],
-          "remaining": 804.24,
+          "remaining": 759.23,
           "credit_total": 3895.0,
-          "credit_expiry_at": 1799392843000,
+          "credit_expiry_at": 1801276732000,
           "week_progress": [
             false,
             false,
@@ -77,9 +77,9 @@
             },
             {
               "name": "平台奖励积分",
-              "remaining": 304.24,
+              "remaining": 259.23,
               "total": 3395.0,
-              "used": 3090.76
+              "used": 3135.77
             },
             {
               "name": "模型专属积分",
@@ -318,6 +318,12 @@
             "likes": 1,
             "videos": 1,
             "today_exp": 0,
+            "today_tasks": {
+              "login": true,
+              "watch": true,
+              "share": true,
+              "coin": false
+            },
             "exp_log": [
               {
                 "delta": 5,
@@ -349,7 +355,8 @@
                 "reason": "分享视频奖励",
                 "time": "2026-12-31 02:50:27"
               }
-            ]
+            ],
+            "unread": 5
           },
           "reward_after": {
             "login": true,
@@ -522,13 +529,15 @@
             "text": "这个真想要",
             "at": "Wed Dec 30 12:01:52 +0800 2026",
             "likes": 1,
-            "comments": 0
+            "comments": 0,
+            "reposts": 0
           },
           {
             "text": "抽抽抽",
             "at": "Mon Dec 21 15:02:08 +0800 2026",
             "likes": 0,
-            "comments": 0
+            "comments": 0,
+            "reposts": 0
           }
         ]
       },
@@ -635,7 +644,7 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798810615585,
+      "snapshot_at": 1798811853199,
       "accounts": [
         {
           "name": "雷小号",
