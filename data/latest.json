@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01 17:56:22",
+  "at": "2027-01-01 18:38:25",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -7,7 +7,7 @@
     {
       "station": "workbuddy",
       "ok": true,
-      "report": "WorkBuddy：雷豪 今日旅行名额已用完",
+      "report": "WorkBuddy：雷豪 今日旅行名额已用完；沐尘 今日旅行名额已用完",
       "accounts": [
         {
           "name": "雷豪",
@@ -42,6 +42,40 @@
           "remaining": 822.0,
           "credit_total": 3895.0,
           "credit_expiry_at": 1799214071000
+        },
+        {
+          "name": "沐尘",
+          "ok": true,
+          "result": "ALREADY",
+          "report": "今日旅行名额已用完",
+          "streak_days": 8,
+          "total_credits": 800,
+          "free_models": [
+            {
+              "id": "hy4.1-flash",
+              "name": "Hy4.1 flash",
+              "status": "normal",
+              "used_percent": 0,
+              "reset_at": null
+            },
+            {
+              "id": "deepseek-v4.1-flash",
+              "name": "DeepSeek-V4.1-Flash",
+              "status": "pending_auth",
+              "used_percent": 100,
+              "reset_at": 1798858499
+            },
+            {
+              "id": "glm-5.3-flash",
+              "name": "GLM-5.3-Flash",
+              "status": "normal",
+              "used_percent": 98,
+              "reset_at": 1798861274
+            }
+          ],
+          "remaining": 814.39,
+          "credit_total": 3064.0,
+          "credit_expiry_at": 1799294893000
         }
       ]
     },
@@ -317,7 +351,7 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798797005096,
+      "snapshot_at": 1798799746556,
       "accounts": [
         {
           "name": "雷小号",
