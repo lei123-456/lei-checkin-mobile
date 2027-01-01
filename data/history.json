@@ -1,5 +1,51 @@
 [
   {
+    "at": "2027-01-01 13:04:41",
+    "ok": true,
+    "source": "github-actions",
+    "alerts": [],
+    "stations": [
+      {
+        "station": "workbuddy",
+        "ok": true,
+        "report": "WorkBuddy：雷豪 Buddy 旅行中",
+        "accounts": [
+          {
+            "name": "雷豪",
+            "ok": true,
+            "result": "ALREADY",
+            "report": "Buddy 旅行中",
+            "streak_days": 1,
+            "total_credits": 100,
+            "free_models": [
+              {
+                "id": "hy4.1-flash",
+                "name": "Hy4.1 flash",
+                "status": "normal",
+                "used_percent": 0,
+                "reset_at": 1798859239
+              },
+              {
+                "id": "deepseek-v4.1-flash",
+                "name": "DeepSeek-V4.1-Flash",
+                "status": "normal",
+                "used_percent": 9,
+                "reset_at": 1798865677
+              },
+              {
+                "id": "glm-5.3-flash",
+                "name": "GLM-5.3-Flash",
+                "status": "normal",
+                "used_percent": 0,
+                "reset_at": null
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "at": "2027-01-01 13:03:54",
     "ok": true,
     "source": "github-actions",
