@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01 20:08:24",
+  "at": "2027-01-01 20:15:31",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -85,6 +85,70 @@
               "total": 0.0,
               "used": 0.0
             }
+          ],
+          "buddy": {
+            "name": "暴富喵",
+            "rarity": "UR",
+            "soul_desc": "清醒务实，搞钱目标感极强：拥有极强职场判断力，能精准抓住项目、流量、升职机遇，从不内耗、不纠结无效人际关系。”",
+            "thumbnail_url": "https://download.codebuddy.cn/growth-plan/ce213474871e88c6.png",
+            "collected": 4,
+            "buddies": [
+              {
+                "name": "量子喵",
+                "rarity": "R",
+                "acquired_at": "2026-12-27T11:41:40+08:00",
+                "current_buddy": false
+              },
+              {
+                "name": "镜头喵",
+                "rarity": "R",
+                "acquired_at": "2026-12-15T18:59:56+08:00",
+                "current_buddy": false
+              },
+              {
+                "name": "暴富喵",
+                "rarity": "UR",
+                "acquired_at": "2026-12-15T18:59:48+08:00",
+                "current_buddy": true
+              },
+              {
+                "name": "斜杠喵",
+                "rarity": "R",
+                "acquired_at": "2026-12-15T18:01:19+08:00",
+                "current_buddy": false
+              }
+            ],
+            "total": 23
+          },
+          "invite": {
+            "code": "tyvsko5zhhtly8",
+            "invite_count": 0,
+            "valid_invite_count": 0,
+            "total_credits": 0,
+            "inviter_reward_credits": 50,
+            "max_invite_count": 0,
+            "cap_reached": false
+          },
+          "ambassador": false,
+          "growth_tasks": [
+            {
+              "title": "关注「腾讯 WorkBuddy」公众号与视频号",
+              "reward_credit": 50,
+              "reward_energy": 5,
+              "status": "claimed"
+            },
+            {
+              "title": "体验 WorkBuddy 「发现应用」",
+              "reward_credit": 50,
+              "reward_energy": 5,
+              "status": "claimed"
+            },
+            {
+              "title": "领取一只 Buddy",
+              "reward_credit": 300,
+              "reward_energy": 8,
+              "status": "claimed"
+            }
           ]
         },
         {
@@ -99,7 +163,7 @@
               "id": "hy4.1-flash",
               "name": "Hy4.1 flash",
               "status": "normal",
-              "used_percent": 80,
+              "used_percent": 99,
               "reset_at": 1798886810
             },
             {
@@ -163,6 +227,65 @@
               "total": 0.0,
               "used": 0.0
             }
+          ],
+          "buddy": {
+            "name": "星际喵",
+            "personality": "愿景探索者",
+            "rarity": "SR",
+            "soul_desc": "身穿白色宇航服，透明面罩下是专注的眼神，脚边插着猫爪旗帜。勇于探索未知领域，把 AI 的边界不断外推。",
+            "thumbnail_url": "https://acc-1258344699.cos.accelerate.myqcloud.com/web/usercenter/activity/GrowthSpace/BuddyCats/xingji-miao.png",
+            "collected": 3,
+            "buddies": [
+              {
+                "name": "设计喵",
+                "rarity": "R",
+                "acquired_at": "2026-12-30T12:00:12+08:00",
+                "current_buddy": false
+              },
+              {
+                "name": "星际喵",
+                "rarity": "SR",
+                "acquired_at": "2026-12-28T18:41:46+08:00",
+                "current_buddy": true
+              },
+              {
+                "name": "档案喵",
+                "rarity": "R",
+                "acquired_at": "2026-12-25T10:04:45+08:00",
+                "current_buddy": false
+              }
+            ],
+            "total": 23
+          },
+          "invite": {
+            "code": "p5vgag3tj",
+            "invite_count": 0,
+            "valid_invite_count": 0,
+            "total_credits": 0,
+            "inviter_reward_credits": 50,
+            "max_invite_count": 0,
+            "cap_reached": false
+          },
+          "ambassador": false,
+          "growth_tasks": [
+            {
+              "title": "关注「腾讯 WorkBuddy」公众号与视频号",
+              "reward_credit": 50,
+              "reward_energy": 5,
+              "status": "claimed"
+            },
+            {
+              "title": "体验 WorkBuddy 「发现应用」",
+              "reward_credit": 50,
+              "reward_energy": 5,
+              "status": "claimed"
+            },
+            {
+              "title": "领取一只 Buddy",
+              "reward_credit": 300,
+              "reward_energy": 8,
+              "status": "claimed"
+            }
           ]
         }
       ]
@@ -180,10 +303,10 @@
           "report": "B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
           "need_refresh": false,
           "reward_after": {
-            "login": true,
-            "watch": true,
-            "share": true,
-            "coins": 0
+            "login": null,
+            "watch": null,
+            "share": null,
+            "coins": null
           },
           "reward_before": {
             "login": true,
@@ -439,7 +562,7 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798804972538,
+      "snapshot_at": 1798805372723,
       "accounts": [
         {
           "name": "雷小号",
