@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01 22:38:32",
+  "at": "2027-01-01 23:08:35",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -41,9 +41,25 @@
               "source": "desktop"
             }
           ],
-          "remaining": 693.86,
+          "remaining": 631.98,
           "credit_total": 3895.0,
           "credit_expiry_at": 1801335008000,
+          "credit_expiry_buckets": [
+            {
+              "date": "2027-01-31",
+              "at": 1801335008000,
+              "amount": 531.98,
+              "days_left": 29.2
+            },
+            {
+              "date": "2027-02-01",
+              "at": 1801443257000,
+              "amount": 100.0,
+              "days_left": 30.4
+            }
+          ],
+          "credit_expiry_d7": 0,
+          "credit_expiry_d30": 531.98,
           "week_progress": [
             false,
             false,
@@ -77,9 +93,9 @@
             },
             {
               "name": "平台奖励积分",
-              "remaining": 193.86,
+              "remaining": 131.98,
               "total": 3395.0,
-              "used": 3201.14
+              "used": 3263.02
             },
             {
               "name": "模型专属积分",
@@ -189,6 +205,40 @@
           "remaining": 814.39,
           "credit_total": 3064.0,
           "credit_expiry_at": 1799294893000,
+          "credit_expiry_buckets": [
+            {
+              "date": "2027-01-07",
+              "at": 1799294893000,
+              "amount": 8.92,
+              "days_left": 5.5
+            },
+            {
+              "date": "2027-01-08",
+              "at": 1799397719000,
+              "amount": 6.0,
+              "days_left": 6.7
+            },
+            {
+              "date": "2027-01-30",
+              "at": 1801276734000,
+              "amount": 99.47,
+              "days_left": 28.5
+            },
+            {
+              "date": "2027-01-31",
+              "at": 1801335017000,
+              "amount": 600.0,
+              "days_left": 29.2
+            },
+            {
+              "date": "2027-02-01",
+              "at": 1801443260000,
+              "amount": 100.0,
+              "days_left": 30.4
+            }
+          ],
+          "credit_expiry_d7": 14.92,
+          "credit_expiry_d30": 714.39,
           "week_progress": [
             false,
             false,
@@ -327,17 +377,17 @@
               },
               {
                 "delta": 5,
-                "reason": "分享视频奖励",
-                "time": "2026-12-31 02:50:27"
-              },
-              {
-                "delta": 5,
                 "reason": "观看视频奖励",
                 "time": "2026-12-31 02:50:27"
               },
               {
                 "delta": 5,
                 "reason": "登录奖励",
+                "time": "2026-12-31 02:50:27"
+              },
+              {
+                "delta": 5,
+                "reason": "分享视频奖励",
                 "time": "2026-12-31 02:50:27"
               }
             ],
@@ -364,16 +414,16 @@
             "vip_due_date": 1783785600000
           },
           "reward_after": {
-            "login": null,
-            "watch": null,
-            "share": null,
-            "coins": null
+            "login": true,
+            "watch": true,
+            "share": true,
+            "coins": 0
           },
           "reward_before": {
-            "login": null,
-            "watch": null,
-            "share": null,
-            "coins": null
+            "login": true,
+            "watch": true,
+            "share": true,
+            "coins": 0
           }
         }
       ],
@@ -397,17 +447,17 @@
           },
           {
             "delta": 5,
-            "reason": "分享视频奖励",
-            "time": "2026-12-31 02:50:27"
-          },
-          {
-            "delta": 5,
             "reason": "观看视频奖励",
             "time": "2026-12-31 02:50:27"
           },
           {
             "delta": 5,
             "reason": "登录奖励",
+            "time": "2026-12-31 02:50:27"
+          },
+          {
+            "delta": 5,
+            "reason": "分享视频奖励",
             "time": "2026-12-31 02:50:27"
           }
         ],
@@ -706,7 +756,7 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798814022368,
+      "snapshot_at": 1798815871643,
       "accounts": [
         {
           "name": "雷小号",
@@ -739,25 +789,49 @@
           "earned_amount": 1100,
           "milestones": [
             {
+              "claimable": false,
+              "code": "points_milestone_5000",
               "done": false,
               "reward": 1300,
+              "status": "locked",
               "threshold": 5000,
               "title": "累计获得 5000 点额度"
             },
             {
+              "claimable": false,
+              "code": "points_milestone_2000",
               "done": false,
               "reward": 500,
+              "status": "locked",
               "threshold": 2000,
               "title": "累计获得 2000 点额度"
             },
             {
+              "claimable": false,
+              "code": "points_milestone_500",
               "done": true,
               "reward": 200,
+              "status": "claimed",
               "threshold": 500,
               "title": "累计获得 500 点额度"
             }
           ],
-          "tasks": []
+          "tasks": [
+            {
+              "checked": true,
+              "claimable": false,
+              "reward": 0,
+              "title": "每日签到"
+            }
+          ],
+          "checkin_info": {
+            "checked": true,
+            "continuous_days": 1,
+            "last_date": "2027-01-01",
+            "reward": 200,
+            "reward_type": "quota_grant",
+            "total_days": 3
+          }
         },
         {
           "name": "我爱计算机",
@@ -785,25 +859,49 @@
           "earned_amount": 11500,
           "milestones": [
             {
+              "claimable": false,
+              "code": "points_milestone_5000",
               "done": true,
               "reward": 1300,
+              "status": "claimed",
               "threshold": 5000,
               "title": "累计获得 5000 点额度"
             },
             {
+              "claimable": false,
+              "code": "points_milestone_2000",
               "done": true,
               "reward": 500,
+              "status": "claimed",
               "threshold": 2000,
               "title": "累计获得 2000 点额度"
             },
             {
+              "claimable": false,
+              "code": "points_milestone_500",
               "done": true,
               "reward": 200,
+              "status": "claimed",
               "threshold": 500,
               "title": "累计获得 500 点额度"
             }
           ],
-          "tasks": []
+          "tasks": [
+            {
+              "checked": true,
+              "claimable": false,
+              "reward": 0,
+              "title": "每日签到"
+            }
+          ],
+          "checkin_info": {
+            "checked": true,
+            "continuous_days": 1,
+            "last_date": "2027-01-01",
+            "reward": 200,
+            "reward_type": "quota_grant",
+            "total_days": 35
+          }
         }
       ]
     }
