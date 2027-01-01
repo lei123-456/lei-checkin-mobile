@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01 13:12:33",
+  "at": "2027-01-01 15:22:21",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -7,15 +7,15 @@
     {
       "station": "workbuddy",
       "ok": true,
-      "report": "WorkBuddy：雷豪 Buddy 旅行中",
+      "report": "WorkBuddy：雷豪 领旅行礼物 +5 积分；今日旅行名额已用完",
       "accounts": [
         {
           "name": "雷豪",
           "ok": true,
           "result": "ALREADY",
-          "report": "Buddy 旅行中",
-          "streak_days": 1,
-          "total_credits": 100,
+          "report": "领旅行礼物 +5 积分；今日旅行名额已用完",
+          "streak_days": 15,
+          "total_credits": 1500,
           "free_models": [
             {
               "id": "hy4.1-flash",
@@ -27,16 +27,16 @@
             {
               "id": "deepseek-v4.1-flash",
               "name": "DeepSeek-V4.1-Flash",
-              "status": "normal",
-              "used_percent": 10,
+              "status": "pending_auth",
+              "used_percent": 100,
               "reset_at": 1798865677
             },
             {
               "id": "glm-5.3-flash",
               "name": "GLM-5.3-Flash",
               "status": "normal",
-              "used_percent": 0,
-              "reset_at": null
+              "used_percent": 8,
+              "reset_at": 1798872203
             }
           ]
         }
