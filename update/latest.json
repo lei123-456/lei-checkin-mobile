@@ -1,0 +1,16 @@
+{
+  "desktop": {
+    "version": "1.1.0",
+    "url": "update/lei-checkin.exe",
+    "size": 41261056,
+    "notes": "超话等级改官方徽章名（钻超/金超/银超）；新增设置页在线更新"
+  },
+  "android": {
+    "versionCode": 103,
+    "versionName": "1.0.3",
+    "url": "update/lei-checkin.apk",
+    "size": 2338380,
+    "notes": "云端页自动实时刷新；超话等级/连签修正；新增应用内在线更新"
+  },
+  "updated_at": "2027-01-01 11:43:33"
+}
