@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-02 21:38:36",
+  "at": "2027-01-02 22:08:45",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -55,13 +55,13 @@
               "date": "2027-02-01",
               "at": 1801443257000,
               "amount": 100.0,
-              "days_left": 29.5
+              "days_left": 29.4
             },
             {
               "date": "2027-02-02",
               "at": 1801503515000,
               "amount": 100.0,
-              "days_left": 30.2
+              "days_left": 30.1
             }
           ],
           "credit_expiry_d7": 0,
@@ -202,7 +202,7 @@
               "name": "GLM-5.3-Flash",
               "status": "normal",
               "used_percent": 0,
-              "reset_at": null
+              "reset_at": 1798985198
             }
           ],
           "remaining": 922.39,
@@ -243,13 +243,13 @@
               "date": "2027-02-01",
               "at": 1801443260000,
               "amount": 100.0,
-              "days_left": 29.5
+              "days_left": 29.4
             },
             {
               "date": "2027-02-02",
               "at": 1801503528000,
               "amount": 100.0,
-              "days_left": 30.2
+              "days_left": 30.1
             }
           ],
           "credit_expiry_d7": 22.92,
@@ -397,12 +397,12 @@
               },
               {
                 "delta": 5,
-                "reason": "分享视频奖励",
+                "reason": "登录奖励",
                 "time": "2027-01-01 10:47:23"
               },
               {
                 "delta": 5,
-                "reason": "登录奖励",
+                "reason": "观看视频奖励",
                 "time": "2027-01-01 10:47:23"
               }
             ],
@@ -467,12 +467,12 @@
           },
           {
             "delta": 5,
-            "reason": "分享视频奖励",
+            "reason": "登录奖励",
             "time": "2027-01-01 10:47:23"
           },
           {
             "delta": 5,
-            "reason": "登录奖励",
+            "reason": "观看视频奖励",
             "time": "2027-01-01 10:47:23"
           }
         ],
@@ -771,7 +771,7 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798896802479,
+      "snapshot_at": 1798898666413,
       "accounts": [
         {
           "name": "雷小号",
