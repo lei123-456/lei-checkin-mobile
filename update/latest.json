@@ -1,11 +1,11 @@
 {
   "desktop": {
-    "version": "1.5.0",
+    "version": "1.6.0",
     "url": "https://qiandao.leihao.pro/lei/update/file/lei-checkin-pro.exe",
     "size": 41915392,
-    "notes": "内测版：新功能先上线这里，稳定后推送到分享版。新增自动回滚、匿名崩溃上报、运营看板",
+    "notes": "内测版 1.6.0：本地接口鉴权、账号健康自检、分步引导、云端配置双向同步、签到日历与趋势、公告灰度、脱敏诊断包与手机 PWA",
     "url_gz": "https://qiandao.leihao.pro/lei/update/file/lei-checkin-pro.exe.gz",
-    "sha256": "168164232a96e00ee198fd471ab483c146be9f92cc3b31b0a0bc690f1e754db2"
+    "sha256": "1a2e8be16daff6a667cad27a69f33e9464974b33221d1255a55cdc0fd1c4f53d"
   },
   "android": {
     "versionCode": 126,
@@ -14,14 +14,14 @@
     "size": 2393411,
     "notes": "1.3.1 补充更新：\n1. WorkBuddy 账号页新增「积分到期明细」（逐笔到期 + 7/30 天内到期汇总）；\n2. 豆包账号卡显示 连续签到天数 / 累计天数 / 今日奖励，周一提示双倍；\n3. 豆包里程碑区分 已领 / 可领取 / 未达成，并提示可领数量；\n4. 同步 1.3.0 全部新功能（功能开关、成就、帮助、浅/深分享模板、语音播报等）。"
   },
-  "updated_at": "2027-01-02 13:09:33",
+  "updated_at": "2027-01-02 13:09:46",
   "highlights": {
     "desktop": [
-      "设置→常规新增云端同步（注册/登录/立即同步）",
-      "手机打开 qiandao.leihao.pro/lei/phone 登录同一账号即可查看",
-      "WorkBuddy/豆包/社交签到状态、积分到期明细、连签与里程碑全量展示",
-      "签到仍在本机执行，云端只存状态快照",
-      "更新下载优先走自有服务器，GitHub 失效也能自动更新"
+      "本地接口加随机令牌，防止其它网页调用本机接口",
+      "概览顶部账号健康自检，失败原因分类并一键重新登录",
+      "云端配置双向同步：手机改签到时间与开关，桌面自动应用",
+      "手机页新增签到日历、连续天数与近 14 天收益趋势",
+      "一键导出脱敏诊断包，支持灰度发布与公告下发"
     ],
     "android": [
       "WorkBuddy 积分到期明细",
@@ -30,11 +30,11 @@
     ]
   },
   "desktop-share": {
-    "version": "1.5.0",
+    "version": "1.6.0",
     "url": "https://qiandao.leihao.pro/lei/update/file/lei-checkin-share.exe",
     "size": 41912832,
-    "notes": "稳定版：崩溃看门狗+自动回滚、压缩更新、三步引导、手机页改密码与每日推送",
+    "notes": "稳定版 1.6.0：崩溃看门狗、自动回滚、本地接口鉴权、账号健康自检、配置同步与手机 PWA",
     "url_gz": "https://qiandao.leihao.pro/lei/update/file/lei-checkin-share.exe.gz",
-    "sha256": "39b111efde77b76d7f1c3e03b495a3e78926bb92606ab60ebc001faf7e3bcfd0"
+    "sha256": "9139b3a0b335370caa0766810642f40207126d3b0df3dd20e784266f9624e528"
   }
 }
