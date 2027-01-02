@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-02 10:14:35",
+  "at": "2027-01-02 10:38:20",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -385,9 +385,24 @@
             "bcoin": 0,
             "exp_log": [
               {
+                "delta": 20,
+                "reason": "视频投币奖励",
+                "time": "2027-01-02 10:10:27"
+              },
+              {
+                "delta": 5,
+                "reason": "观看视频奖励",
+                "time": "2027-01-02 01:39:03"
+              },
+              {
                 "delta": 5,
                 "reason": "分享视频奖励",
-                "time": "2027-01-01 10:47:23"
+                "time": "2027-01-02 01:39:03"
+              },
+              {
+                "delta": 5,
+                "reason": "登录奖励",
+                "time": "2027-01-02 01:39:03"
               },
               {
                 "delta": 5,
@@ -398,21 +413,6 @@
                 "delta": 5,
                 "reason": "观看视频奖励",
                 "time": "2027-01-01 10:47:23"
-              },
-              {
-                "delta": 5,
-                "reason": "观看视频奖励",
-                "time": "2026-12-31 02:50:27"
-              },
-              {
-                "delta": 5,
-                "reason": "登录奖励",
-                "time": "2026-12-31 02:50:27"
-              },
-              {
-                "delta": 5,
-                "reason": "分享视频奖励",
-                "time": "2026-12-31 02:50:27"
               }
             ],
             "exp_next": "--",
@@ -424,9 +424,9 @@
             "following": 268,
             "likes": 1,
             "mid": "33426131",
-            "today_exp": 0,
+            "today_exp": 20,
             "today_tasks": {
-              "coin": false,
+              "coin": true,
               "login": true,
               "share": true,
               "watch": true
@@ -455,9 +455,24 @@
         "bcoin": 0,
         "exp_log": [
           {
+            "delta": 20,
+            "reason": "视频投币奖励",
+            "time": "2027-01-02 10:10:27"
+          },
+          {
+            "delta": 5,
+            "reason": "观看视频奖励",
+            "time": "2027-01-02 01:39:03"
+          },
+          {
             "delta": 5,
             "reason": "分享视频奖励",
-            "time": "2027-01-01 10:47:23"
+            "time": "2027-01-02 01:39:03"
+          },
+          {
+            "delta": 5,
+            "reason": "登录奖励",
+            "time": "2027-01-02 01:39:03"
           },
           {
             "delta": 5,
@@ -468,21 +483,6 @@
             "delta": 5,
             "reason": "观看视频奖励",
             "time": "2027-01-01 10:47:23"
-          },
-          {
-            "delta": 5,
-            "reason": "观看视频奖励",
-            "time": "2026-12-31 02:50:27"
-          },
-          {
-            "delta": 5,
-            "reason": "登录奖励",
-            "time": "2026-12-31 02:50:27"
-          },
-          {
-            "delta": 5,
-            "reason": "分享视频奖励",
-            "time": "2026-12-31 02:50:27"
           }
         ],
         "exp_next": "--",
@@ -494,9 +494,9 @@
         "following": 268,
         "likes": 1,
         "mid": "33426131",
-        "today_exp": 0,
+        "today_exp": 20,
         "today_tasks": {
-          "coin": false,
+          "coin": true,
           "login": true,
           "share": true,
           "watch": true
@@ -780,7 +780,7 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798817101904,
+      "snapshot_at": 1798857197796,
       "accounts": [
         {
           "name": "雷小号",
@@ -788,7 +788,7 @@
           "state": "ready",
           "available": true,
           "checkin_status": "",
-          "last_checkin_at": 1798796113422,
+          "last_checkin_at": 1798855811018,
           "quota_items": [
             {
               "balance": 3242,
@@ -842,14 +842,14 @@
           ],
           "tasks": [
             {
-              "checked": true,
-              "claimable": false,
+              "checked": false,
+              "claimable": true,
               "reward": 0,
               "title": "每日签到"
             }
           ],
           "checkin_info": {
-            "checked": true,
+            "checked": false,
             "continuous_days": 1,
             "last_date": "2027-01-01",
             "reward": 200,
@@ -863,7 +863,7 @@
           "state": "ready",
           "available": true,
           "checkin_status": "",
-          "last_checkin_at": 1798795006716,
+          "last_checkin_at": 1798855811844,
           "quota_items": [
             {
               "balance": 928,
@@ -912,14 +912,14 @@
           ],
           "tasks": [
             {
-              "checked": true,
-              "claimable": false,
+              "checked": false,
+              "claimable": true,
               "reward": 0,
               "title": "每日签到"
             }
           ],
           "checkin_info": {
-            "checked": true,
+            "checked": false,
             "continuous_days": 1,
             "last_date": "2027-01-01",
             "reward": 200,
