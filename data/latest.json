@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-02 19:38:24",
+  "at": "2027-01-02 19:57:17",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -28,10 +28,9 @@
             {
               "id": "deepseek-v4.1-flash",
               "name": "DeepSeek-V4.1-Flash",
-              "status": "exhausted",
+              "status": "authorized",
               "used_percent": 100,
-              "reset_at": 1798954953,
-              "source": "desktop"
+              "reset_at": 1798954953
             },
             {
               "id": "glm-5.3-flash",
@@ -42,37 +41,31 @@
               "source": "desktop"
             }
           ],
-          "remaining": 731.79,
+          "remaining": 705.99,
           "credit_total": 4002.0,
-          "credit_expiry_at": 1799460609000,
+          "credit_expiry_at": 1801335008000,
           "credit_expiry_buckets": [
-            {
-              "date": "2027-01-09",
-              "at": 1799460609000,
-              "amount": 6.17,
-              "days_left": 6.6
-            },
             {
               "date": "2027-01-31",
               "at": 1801335008000,
-              "amount": 525.62,
+              "amount": 505.99,
               "days_left": 28.3
             },
             {
               "date": "2027-02-01",
               "at": 1801443257000,
               "amount": 100.0,
-              "days_left": 29.6
+              "days_left": 29.5
             },
             {
               "date": "2027-02-02",
               "at": 1801503515000,
               "amount": 100.0,
-              "days_left": 30.3
+              "days_left": 30.2
             }
           ],
-          "credit_expiry_d7": 6.17,
-          "credit_expiry_d30": 631.79,
+          "credit_expiry_d7": 0,
+          "credit_expiry_d30": 605.99,
           "week_progress": [
             false,
             false,
@@ -106,9 +99,9 @@
             },
             {
               "name": "平台奖励积分",
-              "remaining": 231.79,
+              "remaining": 205.99,
               "total": 3502.0,
-              "used": 3270.21
+              "used": 3296.01
             },
             {
               "name": "模型专属积分",
@@ -250,13 +243,13 @@
               "date": "2027-02-01",
               "at": 1801443260000,
               "amount": 100.0,
-              "days_left": 29.6
+              "days_left": 29.5
             },
             {
               "date": "2027-02-02",
               "at": 1801503528000,
               "amount": 100.0,
-              "days_left": 30.3
+              "days_left": 30.2
             }
           ],
           "credit_expiry_d7": 22.92,
@@ -404,12 +397,12 @@
               },
               {
                 "delta": 5,
-                "reason": "登录奖励",
+                "reason": "分享视频奖励",
                 "time": "2027-01-01 10:47:23"
               },
               {
                 "delta": 5,
-                "reason": "观看视频奖励",
+                "reason": "登录奖励",
                 "time": "2027-01-01 10:47:23"
               }
             ],
@@ -442,10 +435,10 @@
             "coins": 20
           },
           "reward_before": {
-            "login": true,
-            "watch": true,
-            "share": true,
-            "coins": 20
+            "login": null,
+            "watch": null,
+            "share": null,
+            "coins": null
           }
         }
       ],
@@ -474,12 +467,12 @@
           },
           {
             "delta": 5,
-            "reason": "登录奖励",
+            "reason": "分享视频奖励",
             "time": "2027-01-01 10:47:23"
           },
           {
             "delta": 5,
-            "reason": "观看视频奖励",
+            "reason": "登录奖励",
             "time": "2027-01-01 10:47:23"
           }
         ],
@@ -778,7 +771,7 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798889629310,
+      "snapshot_at": 1798890846764,
       "accounts": [
         {
           "name": "雷小号",
