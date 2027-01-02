@@ -38,12 +38,12 @@
     "sig": "zR3EveDNG/HPWFgbEMwrvmSmol6bLsTjAbhdX6F9Q83/7oOHfKRD0iqDFn0DvPFJdZh4ujGT2P7J62m3gA7gCQ=="
   },
   "android": {
-    "versionCode": 127,
-    "versionName": "1.4.0",
+    "versionCode": 128,
+    "versionName": "1.5.0",
     "url": "https://lei123-456.github.io/lei-checkin-mobile/update/lei-checkin.apk",
-    "sha256": "664cc4052ef124f6715e793157e61ac4007ee40abbf5b6d319e9ca26e3203e0d",
-    "size": 2398423,
-    "notes": "1.4.0：更新源加自有服务器镜像、运行历史导出 CSV/JSON、指纹解锁、通知点击直达对应页、左右滑切页、字号调节、桌面小组件、App 锁防抖"
+    "sha256": "895da4f53b561bcda479cac43944ecafa31dc4b9d67598160bfbc0b0fead9825",
+    "size": 2420378,
+    "notes": "1.5.0：小组件后台自动刷新、下拉磁贴、通知渠道细分、长按图标快捷方式、周/月/年报告切换、异常分析、设置备份、更新 SHA-256 校验、离线快照横幅"
   },
   "highlights": {
     "desktop": [
@@ -63,6 +63,13 @@
       "自定义站点规则、月报归档、分享图与多账号档案"
     ],
     "android": [
+      "小组件每 30 分钟后台自动刷新，不开 App 也是活的",
+      "下拉快捷面板新增「雷の签到」磁贴，今日状态一滑可见",
+      "通知拆成异常/额度/汇总三个渠道，系统设置里可单独关",
+      "长按桌面图标直达 WorkBuddy / 豆包 / 微博·B站",
+      "报告支持周/月/年切换；新增近 30 天异常分析",
+      "设置可备份导出/导入；更新包下载后校验 SHA-256",
+      "离线时明确标注快照时间；稍后再说改为 24 小时不再弹",
       "更新下载优先走自有服务器，国内直连更快更稳",
       "运行历史一键导出 CSV / JSON 到「下载/雷の签到」",
       "App 锁支持指纹解锁，PIN 兜底，连错 5 次锁定 30 秒",
