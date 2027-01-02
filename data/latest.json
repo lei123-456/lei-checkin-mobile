@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-02 10:12:13",
+  "at": "2027-01-02 10:14:35",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -41,10 +41,16 @@
               "source": "desktop"
             }
           ],
-          "remaining": 725.62,
-          "credit_total": 3995.0,
-          "credit_expiry_at": 1801335008000,
+          "remaining": 732.62,
+          "credit_total": 4002.0,
+          "credit_expiry_at": 1799460609000,
           "credit_expiry_buckets": [
+            {
+              "date": "2027-01-09",
+              "at": 1799460609000,
+              "amount": 7.0,
+              "days_left": 7.0
+            },
             {
               "date": "2027-01-31",
               "at": 1801335008000,
@@ -64,8 +70,8 @@
               "days_left": 30.6
             }
           ],
-          "credit_expiry_d7": 0,
-          "credit_expiry_d30": 625.62,
+          "credit_expiry_d7": 7.0,
+          "credit_expiry_d30": 632.62,
           "week_progress": [
             false,
             false,
@@ -99,8 +105,8 @@
             },
             {
               "name": "平台奖励积分",
-              "remaining": 225.62,
-              "total": 3495.0,
+              "remaining": 232.62,
+              "total": 3502.0,
               "used": 3269.38
             },
             {
@@ -366,14 +372,14 @@
     {
       "station": "bilibili",
       "ok": true,
-      "report": "B站：本机B站 B站每日任务：观看视频、分享视频、投币、漫画:跳过",
+      "report": "B站：本机B站 B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
       "accounts": [
         {
           "name": "本机B站",
           "nickname": "红才帮帮主",
           "ok": true,
           "result": "OK",
-          "report": "B站每日任务：观看视频、分享视频、投币、漫画:跳过",
+          "report": "B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
           "need_refresh": false,
           "profile": {
             "bcoin": 0,
@@ -441,7 +447,7 @@
             "login": true,
             "watch": true,
             "share": true,
-            "coins": 0
+            "coins": 20
           }
         }
       ],
