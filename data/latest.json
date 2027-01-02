@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-02 14:38:15",
+  "at": "2027-01-02 15:08:22",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -62,13 +62,13 @@
               "date": "2027-02-01",
               "at": 1801443257000,
               "amount": 100.0,
-              "days_left": 29.8
+              "days_left": 29.7
             },
             {
               "date": "2027-02-02",
               "at": 1801503515000,
               "amount": 100.0,
-              "days_left": 30.5
+              "days_left": 30.4
             }
           ],
           "credit_expiry_d7": 6.53,
@@ -251,13 +251,13 @@
               "date": "2027-02-01",
               "at": 1801443260000,
               "amount": 100.0,
-              "days_left": 29.8
+              "days_left": 29.7
             },
             {
               "date": "2027-02-02",
               "at": 1801503528000,
               "amount": 100.0,
-              "days_left": 30.5
+              "days_left": 30.4
             }
           ],
           "credit_expiry_d7": 22.92,
@@ -437,10 +437,10 @@
             "vip_due_date": 1783785600000
           },
           "reward_after": {
-            "login": true,
-            "watch": true,
-            "share": true,
-            "coins": 20
+            "login": null,
+            "watch": null,
+            "share": null,
+            "coins": null
           },
           "reward_before": {
             "login": true,
@@ -779,7 +779,7 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798871525799,
+      "snapshot_at": 1798873389833,
       "accounts": [
         {
           "name": "雷小号",
