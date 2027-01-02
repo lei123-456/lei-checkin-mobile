@@ -38,10 +38,12 @@
     "sig": "zR3EveDNG/HPWFgbEMwrvmSmol6bLsTjAbhdX6F9Q83/7oOHfKRD0iqDFn0DvPFJdZh4ujGT2P7J62m3gA7gCQ=="
   },
   "android": {
-    "versionCode": 126,
-    "versionName": "1.3.1",
+    "versionCode": 127,
+    "versionName": "1.4.0",
     "url": "https://qiandao.leihao.pro/lei/update/file/lei-checkin.apk",
-    "notes": ""
+    "sha256": "664cc4052ef124f6715e793157e61ac4007ee40abbf5b6d319e9ca26e3203e0d",
+    "size": 2398423,
+    "notes": "1.4.0：更新源加自有服务器镜像、运行历史导出 CSV/JSON、指纹解锁、通知点击直达对应页、左右滑切页、字号调节、桌面小组件、App 锁防抖"
   },
   "highlights": {
     "desktop": [
@@ -59,6 +61,14 @@
       "更新清单 Ed25519 签名与下载回退",
       "手机页断网离线快照与自动刷新",
       "自定义站点规则、月报归档、分享图与多账号档案"
+    ],
+    "android": [
+      "更新下载优先走自有服务器，国内直连更快更稳",
+      "运行历史一键导出 CSV / JSON 到「下载/雷の签到」",
+      "App 锁支持指纹解锁，PIN 兜底，连错 5 次锁定 30 秒",
+      "通知点击直达对应页面（掉登录→对应站点）",
+      "左右滑动切换底部页面；字号可调大 / 特大",
+      "新增桌面小组件：连签天数 + 今日四个时段状态"
     ]
   },
   "updated_at": "2027-01-02 17:01:29"
