@@ -39,9 +39,9 @@
     "versionCode": 129,
     "versionName": "1.6.0",
     "url": "https://lei123-456.github.io/lei-checkin-mobile/update/lei-checkin.apk",
-    "sha256": "f025034f996afb361c3714def330094d3f6bcdf79ebedc28211480ab732e208b",
-    "size": 2425309,
-    "sig": "9PmAVAXpgTicR1I13WhRCrAEr6X67fNrwUg7/lblw4fmsbLO6xvfKVAWrQZ5znxIZ8D+XOoO1bK/1Afg7xeLBA==",
+    "sha256": "d210ff926edc9be25184e7e9a37a570d6f018be23836c0a36560719a7dd0a8f3",
+    "size": 2425323,
+    "sig": "MDiHGXvGbw0S96JV7M+DNmmHZG54iA2WqI1Y8JoPwXsR0qstxbgnlwIUHKYQ2KRQ5oWqvLtuVrGc+tfaGH5xAg==",
     "notes": "1.6.0：账号健康度总览与积分到期预警、口令加密换机迁移（导入前预览）、更新清单 Ed25519 验签、磁贴/小组件一键补签、失败分类直达操作、通知默认仅异常并合并"
   },
   "highlights": {
