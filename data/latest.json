@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-02 12:08:27",
+  "at": "2027-01-02 12:37:56",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -41,14 +41,14 @@
               "source": "desktop"
             }
           ],
-          "remaining": 732.36,
+          "remaining": 732.23,
           "credit_total": 4002.0,
           "credit_expiry_at": 1799460609000,
           "credit_expiry_buckets": [
             {
               "date": "2027-01-09",
               "at": 1799460609000,
-              "amount": 6.74,
+              "amount": 6.61,
               "days_left": 6.9
             },
             {
@@ -61,17 +61,17 @@
               "date": "2027-02-01",
               "at": 1801443257000,
               "amount": 100.0,
-              "days_left": 29.9
+              "days_left": 29.8
             },
             {
               "date": "2027-02-02",
               "at": 1801503515000,
               "amount": 100.0,
-              "days_left": 30.6
+              "days_left": 30.5
             }
           ],
-          "credit_expiry_d7": 6.74,
-          "credit_expiry_d30": 632.36,
+          "credit_expiry_d7": 6.61,
+          "credit_expiry_d30": 632.23,
           "week_progress": [
             false,
             false,
@@ -105,9 +105,9 @@
             },
             {
               "name": "平台奖励积分",
-              "remaining": 232.36,
+              "remaining": 232.23,
               "total": 3502.0,
-              "used": 3269.64
+              "used": 3269.77
             },
             {
               "name": "模型专属积分",
@@ -250,13 +250,13 @@
               "date": "2027-02-01",
               "at": 1801443260000,
               "amount": 100.0,
-              "days_left": 29.9
+              "days_left": 29.8
             },
             {
               "date": "2027-02-02",
               "at": 1801503528000,
               "amount": 100.0,
-              "days_left": 30.6
+              "days_left": 30.5
             }
           ],
           "credit_expiry_d7": 22.92,
@@ -778,7 +778,7 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798862750283,
+      "snapshot_at": 1798864283978,
       "accounts": [
         {
           "name": "雷小号",
