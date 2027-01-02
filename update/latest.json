@@ -1,9 +1,11 @@
 {
   "desktop": {
     "version": "1.4.0",
-    "url": "update/lei-checkin.exe",
+    "url": "https://qiandao.leihao.pro/lei/update/file/lei-checkin-pro.exe",
     "size": 41915392,
-    "notes": "内测版：新功能先上线这里，稳定后推送到分享版"
+    "notes": "内测版：新功能先上线这里，稳定后推送到分享版",
+    "url_gz": "https://qiandao.leihao.pro/lei/update/file/lei-checkin-pro.exe.gz",
+    "sha256": "aa1307f1c9b3472b6883c6f88e4d007a5320b80fb133716e9c18ae7b03ef8b66"
   },
   "android": {
     "versionCode": 126,
@@ -12,7 +14,7 @@
     "size": 2393411,
     "notes": "1.3.1 补充更新：\n1. WorkBuddy 账号页新增「积分到期明细」（逐笔到期 + 7/30 天内到期汇总）；\n2. 豆包账号卡显示 连续签到天数 / 累计天数 / 今日奖励，周一提示双倍；\n3. 豆包里程碑区分 已领 / 可领取 / 未达成，并提示可领数量；\n4. 同步 1.3.0 全部新功能（功能开关、成就、帮助、浅/深分享模板、语音播报等）。"
   },
-  "updated_at": "2027-01-02 11:36:56",
+  "updated_at": "2027-01-02 11:37:32",
   "highlights": {
     "desktop": [
       "设置→常规新增云端同步（注册/登录/立即同步）",
