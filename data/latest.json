@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-02 10:38:20",
+  "at": "2027-01-02 11:08:26",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -200,10 +200,9 @@
             {
               "id": "deepseek-v4.1-flash",
               "name": "DeepSeek-V4.1-Flash",
-              "status": "exhausted",
-              "used_percent": 100,
-              "reset_at": 1798858499,
-              "source": "desktop"
+              "status": "normal",
+              "used_percent": 0,
+              "reset_at": null
             },
             {
               "id": "glm-5.3-flash",
@@ -222,13 +221,13 @@
               "date": "2027-01-07",
               "at": 1799294893000,
               "amount": 8.92,
-              "days_left": 5.1
+              "days_left": 5.0
             },
             {
               "date": "2027-01-08",
               "at": 1799397719000,
               "amount": 6.0,
-              "days_left": 6.3
+              "days_left": 6.2
             },
             {
               "date": "2027-01-09",
@@ -406,12 +405,12 @@
               },
               {
                 "delta": 5,
-                "reason": "登录奖励",
+                "reason": "分享视频奖励",
                 "time": "2027-01-01 10:47:23"
               },
               {
                 "delta": 5,
-                "reason": "观看视频奖励",
+                "reason": "登录奖励",
                 "time": "2027-01-01 10:47:23"
               }
             ],
@@ -476,12 +475,12 @@
           },
           {
             "delta": 5,
-            "reason": "登录奖励",
+            "reason": "分享视频奖励",
             "time": "2027-01-01 10:47:23"
           },
           {
             "delta": 5,
-            "reason": "观看视频奖励",
+            "reason": "登录奖励",
             "time": "2027-01-01 10:47:23"
           }
         ],
@@ -780,7 +779,7 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798857197796,
+      "snapshot_at": 1798859114970,
       "accounts": [
         {
           "name": "雷小号",
@@ -788,7 +787,7 @@
           "state": "ready",
           "available": true,
           "checkin_status": "",
-          "last_checkin_at": 1798855811018,
+          "last_checkin_at": 1798859082389,
           "quota_items": [
             {
               "balance": 3242,
@@ -863,7 +862,7 @@
           "state": "ready",
           "available": true,
           "checkin_status": "",
-          "last_checkin_at": 1798855811844,
+          "last_checkin_at": 1798859083361,
           "quota_items": [
             {
               "balance": 928,
