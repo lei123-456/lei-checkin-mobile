@@ -32,13 +32,13 @@
     "sig": "2XrqDOYv/0v2T/hWvZYhxtk+Cu3ucE9ypTgSbPgsQ5i5a0RqvRGpYHQi8XlFkd6ur3uGE+Tlfcdj4ToodZDgCQ=="
   },
   "android": {
-    "versionCode": 129,
-    "versionName": "1.6.0",
+    "versionCode": 130,
+    "versionName": "1.7.0",
     "url": "https://lei123-456.github.io/lei-checkin-mobile/update/lei-checkin.apk",
-    "sha256": "d210ff926edc9be25184e7e9a37a570d6f018be23836c0a36560719a7dd0a8f3",
-    "size": 2425323,
-    "sig": "MDiHGXvGbw0S96JV7M+DNmmHZG54iA2WqI1Y8JoPwXsR0qstxbgnlwIUHKYQ2KRQ5oWqvLtuVrGc+tfaGH5xAg==",
-    "notes": "1.6.0：账号健康度总览与积分到期预警、口令加密换机迁移（导入前预览）、更新清单 Ed25519 验签、磁贴/小组件一键补签、失败分类直达操作、通知默认仅异常并合并"
+    "sha256": "f2497afbac6dd2fa8599c67ecf2b24aa7f3ebfe13ed856d77a04a38444611201",
+    "size": 2429569,
+    "sig": "3ZYmm2WZUW9l3UAls9Fi3FDoiTIQ9hV5kgPAciZ7b1BjYy5NnNqW1NO2GI0EVnyIVj68IxEcwjPqTvRVjrtkCA==",
+    "notes": "1.7.0：新增「更新日志」——「配置」页可查看各版本新增 / 优化 / 修复明细，更新弹窗内可直达历史日志"
   },
   "highlights": {
     "desktop": [
@@ -52,15 +52,12 @@
       "更新日志随发布自动写入更新清单并同步到 GitHub 与自有服务器，无需手工维护"
     ],
     "android": [
-      "首页新增「账号健康度」：逐账号显示正常/关注/预警与积分到期提醒",
-      "换机迁移支持口令加密导出（AES-256-GCM），导入前先预览再确认",
-      "更新清单增加 Ed25519 签名校验，下载前验签防篡改",
-      "下拉磁贴 / 小组件新增「立即补签」，点一下直接签到",
-      "异常分析卡的每个失败项都能一键补签 / 切号重登",
-      "通知默认只开异常提醒，同时触发多条会自动合并为一条"
+      "「配置」页新增「更新日志」，可查看各版本新增 / 优化 / 修复明细",
+      "更新弹窗内可直达历史更新日志，升级前先看改了什么",
+      "更新说明与更新日志共用一份数据，每次发版自动同步"
     ]
   },
-  "updated_at": "2027-01-02 20:20:19",
+  "updated_at": "2027-01-02 20:23:59",
   "changelog": {
     "desktop": [
       {
