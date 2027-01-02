@@ -1,39 +1,35 @@
 {
   "desktop": {
-    "version": "1.11.0",
+    "version": "1.11.1",
     "url": "https://github.com/lei123-456/lei-checkin-mobile/releases/latest/download/lei-checkin-pro.exe",
     "url_gz": "https://github.com/lei123-456/lei-checkin-mobile/releases/latest/download/lei-checkin-pro.exe.gz",
-    "sha256": "f3c334db6e8c67e2049e79e19a63770ed9f17b2ae5cf63a1210a5b29a6560599",
-    "size": 42288128,
-    "gz_sha256": "03fc3904714c45114df45bb90c680af3da03321ff4b9804700b5bba664ac31d4",
-    "gz_size": 36823960,
-    "notes": "1.11.0：自定义站点规则可导出分享与一键导入",
+    "sha256": "b370c618a6a01fc05fe0bf3c14a0e6e334e3329438455c89d509f0e8c3edf2c7",
+    "size": 42286080,
+    "gz_sha256": "e33998489638a2c6a42ea83431792c673b2599b3839a2b6c0a181b48e67f4229",
+    "gz_size": 36825434,
+    "notes": "1.11.1：修复多账号限免额度串号（沐尘误显示雷豪的用尽时间与重置时间）",
     "highlights": [
-      "自定义站点支持导出规则包（剪贴板 + JSON 文件，含请求头请勿公开分享）",
-      "支持导入规则包：同名覆盖、其余新增，自动校验并限制 20 个",
-      "新增 4 个规则模板（GET 关键字 / POST JSON / JSON 路径 / 鉴权头）一键填入表单",
-      "服务端新增自助注销账号（密码确认 + 输入「注销」）；备份新增离机副本钩子",
-      "发布流程新增冒烟门禁、在线复验与 GitHub 令牌到期预检"
+      "修复多账号限免额度串号：只读取当前账号自己的客户端额度记录，不再把其它账号的用尽/重置时间套到本账号",
+      "修正后 沐尘 的限免模型恢复为官方实时状态（hy4 可用、deepseek 74%、glm 2%），重置时间按各自账号显示",
+      "手机端「需要注意」里的限免恢复时间补全日期（明天 11:46 恢复），不再只显示 11:46"
     ],
-    "sig": "CI6LM679X0/2Zk7LOkdlh5sqRSzNsNasq3vLyUXcsZXoo8TK9tbwn1Ph+rYyBqZdXy61kJLp6nKO6wpKyWadBA=="
+    "sig": "0UcEsTq7SxMyBQS7t+4vikT4IA15WAR5xyyikMk9pqox/ilHTeX4KfB5GnsLHJKMdL5Adx1JVp1tOZdkNv95CQ=="
   },
   "desktop-share": {
-    "version": "1.11.0",
+    "version": "1.11.1",
     "url": "https://github.com/lei123-456/lei-checkin-mobile/releases/latest/download/lei-checkin-share.exe",
     "url_gz": "https://github.com/lei123-456/lei-checkin-mobile/releases/latest/download/lei-checkin-share.exe.gz",
-    "sha256": "7a601d54117ff2c505e9b7913b73fa97bf5099b58e724489a5c5904057d4ef3e",
-    "size": 42284032,
-    "gz_sha256": "12a7e33aca9f63fa59207794e0a4c8de2691dbac5b5981faccd34d2f98f5cb14",
-    "gz_size": 36820119,
-    "notes": "1.11.0：自定义站点规则可导出分享与一键导入",
+    "sha256": "a91e35fd097e68a29da3ad980b10079856578ab7305777da317918097a0f9060",
+    "size": 42284544,
+    "gz_sha256": "8e56bdde2ea1a2b81d6df30ccd71274d31335398700857300dbdb60a8ea2eedb",
+    "gz_size": 36819129,
+    "notes": "1.11.1：修复多账号限免额度串号（沐尘误显示雷豪的用尽时间与重置时间）",
     "highlights": [
-      "自定义站点支持导出规则包（剪贴板 + JSON 文件，含请求头请勿公开分享）",
-      "支持导入规则包：同名覆盖、其余新增，自动校验并限制 20 个",
-      "新增 4 个规则模板（GET 关键字 / POST JSON / JSON 路径 / 鉴权头）一键填入表单",
-      "服务端新增自助注销账号（密码确认 + 输入「注销」）；备份新增离机副本钩子",
-      "发布流程新增冒烟门禁、在线复验与 GitHub 令牌到期预检"
+      "修复多账号限免额度串号：只读取当前账号自己的客户端额度记录，不再把其它账号的用尽/重置时间套到本账号",
+      "修正后 沐尘 的限免模型恢复为官方实时状态（hy4 可用、deepseek 74%、glm 2%），重置时间按各自账号显示",
+      "手机端「需要注意」里的限免恢复时间补全日期（明天 11:46 恢复），不再只显示 11:46"
     ],
-    "sig": "1XdjMrkR2BP2qUU66T1VytA6sp2Y4MaRkXvpKCFjdIj+E32SpgHRK/wFzdH4FdfDi6yZhSsNREZK3VRcyZ43AQ=="
+    "sig": "8kPRSFzkxODwmPVMvFsnivBr8SYD1nm71hy/pTaWoQGcCCFE/rO5mTeAhzOLitbUrGUtRFT1RrQkFWCHqOymAA=="
   },
   "android": {
     "versionCode": 131,
@@ -46,18 +42,14 @@
   },
   "highlights": {
     "desktop": [
-      "自定义站点支持导出规则包（剪贴板 + JSON 文件，含请求头请勿公开分享）",
-      "支持导入规则包：同名覆盖、其余新增，自动校验并限制 20 个",
-      "新增 4 个规则模板（GET 关键字 / POST JSON / JSON 路径 / 鉴权头）一键填入表单",
-      "服务端新增自助注销账号（密码确认 + 输入「注销」）；备份新增离机副本钩子",
-      "发布流程新增冒烟门禁、在线复验与 GitHub 令牌到期预检"
+      "修复多账号限免额度串号：只读取当前账号自己的客户端额度记录，不再把其它账号的用尽/重置时间套到本账号",
+      "修正后 沐尘 的限免模型恢复为官方实时状态（hy4 可用、deepseek 74%、glm 2%），重置时间按各自账号显示",
+      "手机端「需要注意」里的限免恢复时间补全日期（明天 11:46 恢复），不再只显示 11:46"
     ],
     "desktop-share": [
-      "自定义站点支持导出规则包（剪贴板 + JSON 文件，含请求头请勿公开分享）",
-      "支持导入规则包：同名覆盖、其余新增，自动校验并限制 20 个",
-      "新增 4 个规则模板（GET 关键字 / POST JSON / JSON 路径 / 鉴权头）一键填入表单",
-      "服务端新增自助注销账号（密码确认 + 输入「注销」）；备份新增离机副本钩子",
-      "发布流程新增冒烟门禁、在线复验与 GitHub 令牌到期预检"
+      "修复多账号限免额度串号：只读取当前账号自己的客户端额度记录，不再把其它账号的用尽/重置时间套到本账号",
+      "修正后 沐尘 的限免模型恢复为官方实时状态（hy4 可用、deepseek 74%、glm 2%），重置时间按各自账号显示",
+      "手机端「需要注意」里的限免恢复时间补全日期（明天 11:46 恢复），不再只显示 11:46"
     ],
     "android": [
       "首页改版：余额与额度置顶，先看剩余积分 / 额度与到期时间",
@@ -67,9 +59,27 @@
       "底部导航「微博·B站」精简为「社交」，标签更短更好找"
     ]
   },
-  "updated_at": "2027-01-02 22:41:11",
+  "updated_at": "2027-01-02 22:52:11",
   "changelog": {
     "desktop": [
+      {
+        "version": "1.11.1",
+        "date": "2027-01-02",
+        "items": [
+          {
+            "type": "fix",
+            "text": "修复多账号限免额度串号：只读取当前账号自己的客户端额度记录，不再把其它账号的用尽/重置时间套到本账号"
+          },
+          {
+            "type": "fix",
+            "text": "修正后 沐尘 的限免模型恢复为官方实时状态（hy4 可用、deepseek 74%、glm 2%），重置时间按各自账号显示"
+          },
+          {
+            "type": "new",
+            "text": "手机端「需要注意」里的限免恢复时间补全日期（明天 11:46 恢复），不再只显示 11:46"
+          }
+        ]
+      },
       {
         "version": "1.11.0",
         "date": "2027-01-02",
