@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-02 17:23:12",
+  "at": "2027-01-02 17:38:34",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -30,7 +30,7 @@
               "name": "DeepSeek-V4.1-Flash",
               "status": "exhausted",
               "used_percent": 100,
-              "reset_at": 1798947984,
+              "reset_at": 1798954953,
               "source": "desktop"
             },
             {
@@ -38,18 +38,18 @@
               "name": "GLM-5.3-Flash",
               "status": "exhausted",
               "used_percent": 100,
-              "reset_at": 1798886810,
+              "reset_at": 1798954953,
               "source": "desktop"
             }
           ],
-          "remaining": 732.06,
+          "remaining": 731.86,
           "credit_total": 4002.0,
           "credit_expiry_at": 1799460609000,
           "credit_expiry_buckets": [
             {
               "date": "2027-01-09",
               "at": 1799460609000,
-              "amount": 6.44,
+              "amount": 6.24,
               "days_left": 6.7
             },
             {
@@ -71,8 +71,8 @@
               "days_left": 30.3
             }
           ],
-          "credit_expiry_d7": 6.44,
-          "credit_expiry_d30": 632.06,
+          "credit_expiry_d7": 6.24,
+          "credit_expiry_d30": 631.86,
           "week_progress": [
             false,
             false,
@@ -106,9 +106,9 @@
             },
             {
               "name": "平台奖励积分",
-              "remaining": 232.06,
+              "remaining": 231.86,
               "total": 3502.0,
-              "used": 3269.94
+              "used": 3270.14
             },
             {
               "name": "模型专属积分",
@@ -405,12 +405,12 @@
               },
               {
                 "delta": 5,
-                "reason": "分享视频奖励",
+                "reason": "登录奖励",
                 "time": "2027-01-01 10:47:23"
               },
               {
                 "delta": 5,
-                "reason": "登录奖励",
+                "reason": "观看视频奖励",
                 "time": "2027-01-01 10:47:23"
               }
             ],
@@ -475,12 +475,12 @@
           },
           {
             "delta": 5,
-            "reason": "分享视频奖励",
+            "reason": "登录奖励",
             "time": "2027-01-01 10:47:23"
           },
           {
             "delta": 5,
-            "reason": "登录奖励",
+            "reason": "观看视频奖励",
             "time": "2027-01-01 10:47:23"
           }
         ],
@@ -779,7 +779,7 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798879510629,
+      "snapshot_at": 1798882252006,
       "accounts": [
         {
           "name": "雷小号",
