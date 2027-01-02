@@ -1,82 +1,53 @@
 {
   "desktop": {
-    "version": "1.7.0",
-    "url": "https://github.com/lei123-456/lei-checkin-mobile/releases/latest/download/lei-checkin-pro.exe",
-    "url_gz": "https://github.com/lei123-456/lei-checkin-mobile/releases/latest/download/lei-checkin-pro.exe.gz",
-    "sha256": "d8aba5fa3c708964a48adf3bccf39970d96a44c1962fc796a1bbf303f0591d09",
-    "size": 42203648,
-    "gz_sha256": "4b31a2184f0c8bc160a9bf20b2a7af93898ba72e58787ae4839832af9b79acdb",
-    "gz_size": 36794390,
-    "notes": "1.7.0：离线补签与失败重试、发布脚本与备份恢复、TOTP 二次验证、更新清单签名、代理与多档案、手机页离线提示、自定义站点与月报归档",
+    "version": "1.8.0",
+    "url": "https://github.com/lei123-456/lei-checkin-mobile/releases/download/v1.8.0/lei-checkin-pro.exe",
+    "url_gz": "https://github.com/lei123-456/lei-checkin-mobile/releases/download/v1.8.0/lei-checkin-pro.exe.gz",
+    "sha256": "6697b18a8ab4f93cb5f4b0a4b0436202089ffadfe315263773794e1c3571f6cd",
+    "size": 42215936,
+    "gz_sha256": "ef1204d2f42bd20164cb3144933b7c38273b270169e94c027e7b64995ac5d53d",
+    "gz_size": 36801222,
+    "notes": "1.8.0：托盘菜单新增开机自启 / 看门狗开关 / 打开数据文件夹",
     "highlights": [
-      "离线补签 + 失败自动重试",
-      "发布流水线 release.py / 一键备份恢复",
-      "管理员 TOTP 与服务端健康探针 /lei/api/status",
-      "更新清单 Ed25519 签名与下载回退",
-      "手机页断网离线快照与自动刷新",
-      "自定义站点规则、月报归档、分享图与多账号档案"
+      "托盘右键可直接开关开机自启",
+      "托盘右键可开关看门狗守护",
+      "一键打开数据文件夹"
     ],
-    "sig": "3hZsriPzXoI0ciC8grOGD4rN9/CgEwdSjOHgnNKmwJnUumY8Wah5pyOTLOOXJgmPrnjGGdL+LNmCAZPvgVxuDw=="
+    "sig": "P5mICXnVnzkzLRkWHeySc3mkWGH4MZhO9xTMkd7XWwPjDwR7gXcsPMZs3MCENQf9B7Pj4MHbMjvPYTSeQ7kBAQ=="
   },
   "desktop-share": {
-    "version": "1.7.0",
-    "url": "https://github.com/lei123-456/lei-checkin-mobile/releases/latest/download/lei-checkin-share.exe",
-    "url_gz": "https://github.com/lei123-456/lei-checkin-mobile/releases/latest/download/lei-checkin-share.exe.gz",
-    "sha256": "acbe63000f8ded9a7bb67b1cfb21fb610cc538b46b3b497f73ac8d591276f137",
-    "size": 42198016,
-    "gz_sha256": "6cce518b0ab4c1a434061cdb5562fdde3794c8a401a88987c32fa5aaf8886058",
-    "gz_size": 36795637,
-    "notes": "1.7.0：离线补签与失败重试、发布脚本与备份恢复、TOTP 二次验证、更新清单签名、代理与多档案、手机页离线提示、自定义站点与月报归档",
+    "version": "1.8.0",
+    "url": "https://github.com/lei123-456/lei-checkin-mobile/releases/download/v1.8.0/lei-checkin-share.exe",
+    "url_gz": "https://github.com/lei123-456/lei-checkin-mobile/releases/download/v1.8.0/lei-checkin-share.exe.gz",
+    "sha256": "6685c6154b12c2054f1074a70ae5cdd3a0025ed0c5a593f0ae7fbdbedb25612c",
+    "size": 42205184,
+    "gz_sha256": "abb93d6f31b1707b47db129d0de501fa89ef9cf32dbe9ee7c6697228486fdf93",
+    "gz_size": 36795985,
+    "notes": "1.8.0：托盘菜单新增开机自启 / 看门狗开关 / 打开数据文件夹",
     "highlights": [
-      "离线补签 + 失败自动重试",
-      "发布流水线 release.py / 一键备份恢复",
-      "管理员 TOTP 与服务端健康探针 /lei/api/status",
-      "更新清单 Ed25519 签名与下载回退",
-      "手机页断网离线快照与自动刷新",
-      "自定义站点规则、月报归档、分享图与多账号档案"
+      "托盘右键可直接开关开机自启",
+      "托盘右键可开关看门狗守护",
+      "一键打开数据文件夹"
     ],
-    "sig": "zR3EveDNG/HPWFgbEMwrvmSmol6bLsTjAbhdX6F9Q83/7oOHfKRD0iqDFn0DvPFJdZh4ujGT2P7J62m3gA7gCQ=="
+    "sig": "a7n5x0L+A8KzOFkuJLj0zKeBnv/NlbOYrSHO4Z2fUas9T8ke2eD13kV7s8bREI9o9cyTLKnsP3nBVD1kaIj1CA=="
   },
   "android": {
-    "versionCode": 128,
-    "versionName": "1.5.0",
-    "url": "https://lei123-456.github.io/lei-checkin-mobile/update/lei-checkin.apk",
-    "sha256": "895da4f53b561bcda479cac43944ecafa31dc4b9d67598160bfbc0b0fead9825",
-    "size": 2420378,
-    "notes": "1.5.0：小组件后台自动刷新、下拉磁贴、通知渠道细分、长按图标快捷方式、周/月/年报告切换、异常分析、设置备份、更新 SHA-256 校验、离线快照横幅"
+    "versionCode": 126,
+    "versionName": "1.3.1",
+    "url": "https://qiandao.leihao.pro/lei/update/file/lei-checkin.apk",
+    "notes": ""
   },
   "highlights": {
     "desktop": [
-      "离线补签 + 失败自动重试",
-      "发布流水线 release.py / 一键备份恢复",
-      "管理员 TOTP 与服务端健康探针 /lei/api/status",
-      "更新清单 Ed25519 签名与下载回退",
-      "手机页断网离线快照与自动刷新",
-      "自定义站点规则、月报归档、分享图与多账号档案"
+      "托盘右键可直接开关开机自启",
+      "托盘右键可开关看门狗守护",
+      "一键打开数据文件夹"
     ],
     "desktop-share": [
-      "离线补签 + 失败自动重试",
-      "发布流水线 release.py / 一键备份恢复",
-      "管理员 TOTP 与服务端健康探针 /lei/api/status",
-      "更新清单 Ed25519 签名与下载回退",
-      "手机页断网离线快照与自动刷新",
-      "自定义站点规则、月报归档、分享图与多账号档案"
-    ],
-    "android": [
-      "小组件每 30 分钟后台自动刷新，不开 App 也是活的",
-      "下拉快捷面板新增「雷の签到」磁贴，今日状态一滑可见",
-      "通知拆成异常/额度/汇总三个渠道，系统设置里可单独关",
-      "长按桌面图标直达 WorkBuddy / 豆包 / 微博·B站",
-      "报告支持周/月/年切换；新增近 30 天异常分析",
-      "设置可备份导出/导入；更新包下载后校验 SHA-256",
-      "离线时明确标注快照时间；稍后再说改为 24 小时不再弹",
-      "更新下载优先走自有服务器，国内直连更快更稳",
-      "运行历史一键导出 CSV / JSON 到「下载/雷の签到」",
-      "App 锁支持指纹解锁，PIN 兜底，连错 5 次锁定 30 秒",
-      "通知点击直达对应页面（掉登录→对应站点）",
-      "左右滑动切换底部页面；字号可调大 / 特大",
-      "新增桌面小组件：连签天数 + 今日四个时段状态"
+      "托盘右键可直接开关开机自启",
+      "托盘右键可开关看门狗守护",
+      "一键打开数据文件夹"
     ]
   },
-  "updated_at": "2027-01-02 17:01:29"
+  "updated_at": "2027-01-02T19:15:00+08:00"
 }
