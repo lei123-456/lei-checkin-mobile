@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-02 22:41:04",
+  "at": "2027-01-02 22:58:58",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -49,7 +49,7 @@
               "date": "2027-01-31",
               "at": 1801411199000,
               "amount": 466.47,
-              "days_left": 29.1
+              "days_left": 29.0
             },
             {
               "date": "2027-02-01",
@@ -186,26 +186,23 @@
             {
               "id": "hy4.1-flash",
               "name": "Hy4.1 flash",
-              "status": "exhausted",
-              "used_percent": 100,
-              "reset_at": 1798947984,
-              "source": "desktop"
+              "status": "normal",
+              "used_percent": 0,
+              "reset_at": null
             },
             {
               "id": "deepseek-v4.1-flash",
               "name": "DeepSeek-V4.1-Flash",
-              "status": "exhausted",
-              "used_percent": 100,
-              "reset_at": 1798954953,
-              "source": "desktop"
+              "status": "normal",
+              "used_percent": 85,
+              "reset_at": 1798985288
             },
             {
               "id": "glm-5.3-flash",
               "name": "GLM-5.3-Flash",
-              "status": "exhausted",
-              "used_percent": 100,
-              "reset_at": 1798967048,
-              "source": "desktop"
+              "status": "normal",
+              "used_percent": 2,
+              "reset_at": 1798985198
             }
           ],
           "remaining": 922.39,
@@ -216,13 +213,13 @@
               "date": "2027-01-07",
               "at": 1799294893000,
               "amount": 8.92,
-              "days_left": 4.6
+              "days_left": 4.5
             },
             {
               "date": "2027-01-08",
               "at": 1799397719000,
               "amount": 6.0,
-              "days_left": 5.8
+              "days_left": 5.7
             },
             {
               "date": "2027-01-09",
@@ -366,14 +363,14 @@
     {
       "station": "bilibili",
       "ok": true,
-      "report": "B站：本机B站 B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
+      "report": "B站：本机B站 B站每日任务：观看视频、分享视频、投币、漫画:跳过",
       "accounts": [
         {
           "name": "本机B站",
           "nickname": "红才帮帮主",
           "ok": true,
           "result": "OK",
-          "report": "B站每日任务：观看视频、分享视频、投币:超过投币上限啦~、漫画:跳过",
+          "report": "B站每日任务：观看视频、分享视频、投币、漫画:跳过",
           "need_refresh": false,
           "profile": {
             "bcoin": 0,
@@ -432,10 +429,10 @@
             "vip_due_date": 1783785600000
           },
           "reward_after": {
-            "login": null,
-            "watch": null,
-            "share": null,
-            "coins": null
+            "login": true,
+            "watch": true,
+            "share": true,
+            "coins": 40
           },
           "reward_before": {
             "login": true,
@@ -774,7 +771,7 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798900338463,
+      "snapshot_at": 1798901781011,
       "accounts": [
         {
           "name": "雷小号",
