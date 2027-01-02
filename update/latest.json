@@ -1,35 +1,39 @@
 {
   "desktop": {
-    "version": "1.10.0",
+    "version": "1.11.0",
     "url": "https://github.com/lei123-456/lei-checkin-mobile/releases/latest/download/lei-checkin-pro.exe",
     "url_gz": "https://github.com/lei123-456/lei-checkin-mobile/releases/latest/download/lei-checkin-pro.exe.gz",
-    "sha256": "e0e00bdc465adcb2a2195c7985f9ab5d49adb829ca853a0940cec7df1771bdeb",
-    "size": 42249728,
-    "gz_sha256": "1ea21d18323618c3fca1843171e1b618324cd4e7fb166795eca3bf393b2fd76a",
-    "gz_size": 36810905,
-    "notes": "1.10.0：更新日志",
+    "sha256": "f3c334db6e8c67e2049e79e19a63770ed9f17b2ae5cf63a1210a5b29a6560599",
+    "size": 42288128,
+    "gz_sha256": "03fc3904714c45114df45bb90c680af3da03321ff4b9804700b5bba664ac31d4",
+    "gz_size": 36823960,
+    "notes": "1.11.0：自定义站点规则可导出分享与一键导入",
     "highlights": [
-      "设置 → 关于新增「更新日志」，可查看各版本新增 / 优化 / 修复明细",
-      "发现新版本时提示条可点「更新内容」，先看本次改了什么再决定是否更新",
-      "更新日志随发布自动写入更新清单并同步到 GitHub 与自有服务器，无需手工维护"
+      "自定义站点支持导出规则包（剪贴板 + JSON 文件，含请求头请勿公开分享）",
+      "支持导入规则包：同名覆盖、其余新增，自动校验并限制 20 个",
+      "新增 4 个规则模板（GET 关键字 / POST JSON / JSON 路径 / 鉴权头）一键填入表单",
+      "服务端新增自助注销账号（密码确认 + 输入「注销」）；备份新增离机副本钩子",
+      "发布流程新增冒烟门禁、在线复验与 GitHub 令牌到期预检"
     ],
-    "sig": "TZc+OEm/Akb3EqMAhYr/iz2CYh6eN+3lfljE/jxFg6tq+5KwLVXZ83BtZNO12dJ82jfliKwavTQzJ1oROI9kBA=="
+    "sig": "CI6LM679X0/2Zk7LOkdlh5sqRSzNsNasq3vLyUXcsZXoo8TK9tbwn1Ph+rYyBqZdXy61kJLp6nKO6wpKyWadBA=="
   },
   "desktop-share": {
-    "version": "1.10.0",
+    "version": "1.11.0",
     "url": "https://github.com/lei123-456/lei-checkin-mobile/releases/latest/download/lei-checkin-share.exe",
     "url_gz": "https://github.com/lei123-456/lei-checkin-mobile/releases/latest/download/lei-checkin-share.exe.gz",
-    "sha256": "ece6bc341e62a0494a57e1078bb68608fe28c9f8d503181667283256eba572b4",
-    "size": 42241536,
-    "gz_sha256": "afa590dfb40b1fea70f10f24d39db24bacd7d06d49728cf832ed05cf518adf7b",
-    "gz_size": 36805731,
-    "notes": "1.10.0：更新日志",
+    "sha256": "7a601d54117ff2c505e9b7913b73fa97bf5099b58e724489a5c5904057d4ef3e",
+    "size": 42284032,
+    "gz_sha256": "12a7e33aca9f63fa59207794e0a4c8de2691dbac5b5981faccd34d2f98f5cb14",
+    "gz_size": 36820119,
+    "notes": "1.11.0：自定义站点规则可导出分享与一键导入",
     "highlights": [
-      "设置 → 关于新增「更新日志」，可查看各版本新增 / 优化 / 修复明细",
-      "发现新版本时提示条可点「更新内容」，先看本次改了什么再决定是否更新",
-      "更新日志随发布自动写入更新清单并同步到 GitHub 与自有服务器，无需手工维护"
+      "自定义站点支持导出规则包（剪贴板 + JSON 文件，含请求头请勿公开分享）",
+      "支持导入规则包：同名覆盖、其余新增，自动校验并限制 20 个",
+      "新增 4 个规则模板（GET 关键字 / POST JSON / JSON 路径 / 鉴权头）一键填入表单",
+      "服务端新增自助注销账号（密码确认 + 输入「注销」）；备份新增离机副本钩子",
+      "发布流程新增冒烟门禁、在线复验与 GitHub 令牌到期预检"
     ],
-    "sig": "2XrqDOYv/0v2T/hWvZYhxtk+Cu3ucE9ypTgSbPgsQ5i5a0RqvRGpYHQi8XlFkd6ur3uGE+Tlfcdj4ToodZDgCQ=="
+    "sig": "1XdjMrkR2BP2qUU66T1VytA6sp2Y4MaRkXvpKCFjdIj+E32SpgHRK/wFzdH4FdfDi6yZhSsNREZK3VRcyZ43AQ=="
   },
   "android": {
     "versionCode": 130,
@@ -42,14 +46,18 @@
   },
   "highlights": {
     "desktop": [
-      "设置 → 关于新增「更新日志」，可查看各版本新增 / 优化 / 修复明细",
-      "发现新版本时提示条可点「更新内容」，先看本次改了什么再决定是否更新",
-      "更新日志随发布自动写入更新清单并同步到 GitHub 与自有服务器，无需手工维护"
+      "自定义站点支持导出规则包（剪贴板 + JSON 文件，含请求头请勿公开分享）",
+      "支持导入规则包：同名覆盖、其余新增，自动校验并限制 20 个",
+      "新增 4 个规则模板（GET 关键字 / POST JSON / JSON 路径 / 鉴权头）一键填入表单",
+      "服务端新增自助注销账号（密码确认 + 输入「注销」）；备份新增离机副本钩子",
+      "发布流程新增冒烟门禁、在线复验与 GitHub 令牌到期预检"
     ],
     "desktop-share": [
-      "设置 → 关于新增「更新日志」，可查看各版本新增 / 优化 / 修复明细",
-      "发现新版本时提示条可点「更新内容」，先看本次改了什么再决定是否更新",
-      "更新日志随发布自动写入更新清单并同步到 GitHub 与自有服务器，无需手工维护"
+      "自定义站点支持导出规则包（剪贴板 + JSON 文件，含请求头请勿公开分享）",
+      "支持导入规则包：同名覆盖、其余新增，自动校验并限制 20 个",
+      "新增 4 个规则模板（GET 关键字 / POST JSON / JSON 路径 / 鉴权头）一键填入表单",
+      "服务端新增自助注销账号（密码确认 + 输入「注销」）；备份新增离机副本钩子",
+      "发布流程新增冒烟门禁、在线复验与 GitHub 令牌到期预检"
     ],
     "android": [
       "「配置」页新增「更新日志」，可查看各版本新增 / 优化 / 修复明细",
@@ -57,9 +65,35 @@
       "更新说明与更新日志共用一份数据，每次发版自动同步"
     ]
   },
-  "updated_at": "2027-01-02 20:23:59",
+  "updated_at": "2027-01-02 22:23:04",
   "changelog": {
     "desktop": [
+      {
+        "version": "1.11.0",
+        "date": "2027-01-02",
+        "items": [
+          {
+            "type": "new",
+            "text": "自定义站点支持导出规则包（剪贴板 + JSON 文件，含请求头请勿公开分享）"
+          },
+          {
+            "type": "new",
+            "text": "支持导入规则包：同名覆盖、其余新增，自动校验并限制 20 个"
+          },
+          {
+            "type": "new",
+            "text": "新增 4 个规则模板（GET 关键字 / POST JSON / JSON 路径 / 鉴权头）一键填入表单"
+          },
+          {
+            "type": "new",
+            "text": "服务端新增自助注销账号（密码确认 + 输入「注销」）；备份新增离机副本钩子"
+          },
+          {
+            "type": "new",
+            "text": "发布流程新增冒烟门禁、在线复验与 GitHub 令牌到期预检"
+          }
+        ]
+      },
       {
         "version": "1.10.0",
         "date": "2027-01-02",
