@@ -40,7 +40,7 @@
   "android": {
     "versionCode": 127,
     "versionName": "1.4.0",
-    "url": "https://qiandao.leihao.pro/lei/update/file/lei-checkin.apk",
+    "url": "https://lei123-456.github.io/lei-checkin-mobile/update/lei-checkin.apk",
     "sha256": "664cc4052ef124f6715e793157e61ac4007ee40abbf5b6d319e9ca26e3203e0d",
     "size": 2398423,
     "notes": "1.4.0：更新源加自有服务器镜像、运行历史导出 CSV/JSON、指纹解锁、通知点击直达对应页、左右滑切页、字号调节、桌面小组件、App 锁防抖"
