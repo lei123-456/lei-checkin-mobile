@@ -1,35 +1,39 @@
 {
   "desktop": {
-    "version": "1.8.0",
-    "url": "https://github.com/lei123-456/lei-checkin-mobile/releases/download/v1.8.0/lei-checkin-pro.exe",
-    "url_gz": "https://github.com/lei123-456/lei-checkin-mobile/releases/download/v1.8.0/lei-checkin-pro.exe.gz",
-    "sha256": "6697b18a8ab4f93cb5f4b0a4b0436202089ffadfe315263773794e1c3571f6cd",
-    "size": 42215936,
-    "gz_sha256": "ef1204d2f42bd20164cb3144933b7c38273b270169e94c027e7b64995ac5d53d",
-    "gz_size": 36801222,
-    "notes": "1.8.0：托盘菜单新增开机自启 / 看门狗开关 / 打开数据文件夹",
+    "version": "1.9.0",
+    "url": "https://github.com/lei123-456/lei-checkin-mobile/releases/latest/download/lei-checkin-pro.exe",
+    "url_gz": "https://github.com/lei123-456/lei-checkin-mobile/releases/latest/download/lei-checkin-pro.exe.gz",
+    "sha256": "67398fd1360254347fade6dbc032bd60130ab79010732beb77e03a2f3fb03d9d",
+    "size": 42230784,
+    "gz_sha256": "dcb2d1abc1509e90b6907586e451ab3784368bc1b89f70abe5a98cfbe333a531",
+    "gz_size": 36805213,
+    "notes": "1.9.0：补签窗口收紧 2 小时、风控护栏（单日最多 3 次 / 遇验证码即停）、失败现场留痕、托盘显示今日签到状态、断网离线快照",
     "highlights": [
-      "托盘右键可直接开关开机自启",
-      "托盘右键可开关看门狗守护",
-      "一键打开数据文件夹"
+      "补签窗口收紧到 2 小时，超过时段不再深夜补签",
+      "检测到验证码/限流自动暂停当日重试",
+      "失败自动留下现场 JSON 方便排查",
+      "托盘悬停显示今日 N/M 正常",
+      "本机服务断开时界面显示离线快照时间"
     ],
-    "sig": "P5mICXnVnzkzLRkWHeySc3mkWGH4MZhO9xTMkd7XWwPjDwR7gXcsPMZs3MCENQf9B7Pj4MHbMjvPYTSeQ7kBAQ=="
+    "sig": "zMR6/sRSsJCYAuEjeM6gv7CkvGqQ7VWkkFlwN0/Zey+5KPPLNsOZn1TXrPJwnq1QpYkqs8qDQlTB1spKwHxiBQ=="
   },
   "desktop-share": {
-    "version": "1.8.0",
-    "url": "https://github.com/lei123-456/lei-checkin-mobile/releases/download/v1.8.0/lei-checkin-share.exe",
-    "url_gz": "https://github.com/lei123-456/lei-checkin-mobile/releases/download/v1.8.0/lei-checkin-share.exe.gz",
-    "sha256": "6685c6154b12c2054f1074a70ae5cdd3a0025ed0c5a593f0ae7fbdbedb25612c",
-    "size": 42205184,
-    "gz_sha256": "abb93d6f31b1707b47db129d0de501fa89ef9cf32dbe9ee7c6697228486fdf93",
-    "gz_size": 36795985,
-    "notes": "1.8.0：托盘菜单新增开机自启 / 看门狗开关 / 打开数据文件夹",
+    "version": "1.9.0",
+    "url": "https://github.com/lei123-456/lei-checkin-mobile/releases/latest/download/lei-checkin-share.exe",
+    "url_gz": "https://github.com/lei123-456/lei-checkin-mobile/releases/latest/download/lei-checkin-share.exe.gz",
+    "sha256": "53b5f88604854355ea0f4dda8715a06fe345e78f9c101def8ee1572e703c8194",
+    "size": 42219520,
+    "gz_sha256": "a583cb899f087637b6524412bef79821e5a1852719cb62e66f73fe2253b03bcf",
+    "gz_size": 36802388,
+    "notes": "1.9.0：补签窗口收紧 2 小时、风控护栏（单日最多 3 次 / 遇验证码即停）、失败现场留痕、托盘显示今日签到状态、断网离线快照",
     "highlights": [
-      "托盘右键可直接开关开机自启",
-      "托盘右键可开关看门狗守护",
-      "一键打开数据文件夹"
+      "补签窗口收紧到 2 小时，超过时段不再深夜补签",
+      "检测到验证码/限流自动暂停当日重试",
+      "失败自动留下现场 JSON 方便排查",
+      "托盘悬停显示今日 N/M 正常",
+      "本机服务断开时界面显示离线快照时间"
     ],
-    "sig": "a7n5x0L+A8KzOFkuJLj0zKeBnv/NlbOYrSHO4Z2fUas9T8ke2eD13kV7s8bREI9o9cyTLKnsP3nBVD1kaIj1CA=="
+    "sig": "6Oav9HgSN3N/RIf7Id1IcNuJUogXF6WhISeif2792nhvLsxvsmGzLP9MU3RxelSCYRNQrupXwQEuZzlhfrTbBg=="
   },
   "android": {
     "versionCode": 129,
@@ -42,14 +46,18 @@
   },
   "highlights": {
     "desktop": [
-      "托盘右键可直接开关开机自启",
-      "托盘右键可开关看门狗守护",
-      "一键打开数据文件夹"
+      "补签窗口收紧到 2 小时，超过时段不再深夜补签",
+      "检测到验证码/限流自动暂停当日重试",
+      "失败自动留下现场 JSON 方便排查",
+      "托盘悬停显示今日 N/M 正常",
+      "本机服务断开时界面显示离线快照时间"
     ],
     "desktop-share": [
-      "托盘右键可直接开关开机自启",
-      "托盘右键可开关看门狗守护",
-      "一键打开数据文件夹"
+      "补签窗口收紧到 2 小时，超过时段不再深夜补签",
+      "检测到验证码/限流自动暂停当日重试",
+      "失败自动留下现场 JSON 方便排查",
+      "托盘悬停显示今日 N/M 正常",
+      "本机服务断开时界面显示离线快照时间"
     ],
     "android": [
       "首页新增「账号健康度」：逐账号显示正常/关注/预警与积分到期提醒",
@@ -60,5 +68,5 @@
       "通知默认只开异常提醒，同时触发多条会自动合并为一条"
     ]
   },
-  "updated_at": "2027-01-02T19:20:00+08:00"
+  "updated_at": "2027-01-02 20:00:28"
 }
