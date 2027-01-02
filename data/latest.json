@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-02 22:38:33",
+  "at": "2027-01-02 22:41:04",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -432,10 +432,10 @@
             "vip_due_date": 1783785600000
           },
           "reward_after": {
-            "login": true,
-            "watch": true,
-            "share": true,
-            "coins": 20
+            "login": null,
+            "watch": null,
+            "share": null,
+            "coins": null
           },
           "reward_before": {
             "login": true,
