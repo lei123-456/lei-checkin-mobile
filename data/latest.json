@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-02 12:40:14",
+  "at": "2027-01-02 13:08:21",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -22,15 +22,15 @@
               "name": "Hy4.1 flash",
               "status": "exhausted",
               "used_percent": 100,
-              "reset_at": 1798886810,
+              "reset_at": 1798947984,
               "source": "desktop"
             },
             {
               "id": "deepseek-v4.1-flash",
               "name": "DeepSeek-V4.1-Flash",
-              "status": "authorized",
-              "used_percent": 100,
-              "reset_at": 1798865677
+              "status": "normal",
+              "used_percent": 0,
+              "reset_at": null
             },
             {
               "id": "glm-5.3-flash",
@@ -41,14 +41,14 @@
               "source": "desktop"
             }
           ],
-          "remaining": 732.23,
+          "remaining": 732.15,
           "credit_total": 4002.0,
           "credit_expiry_at": 1799460609000,
           "credit_expiry_buckets": [
             {
               "date": "2027-01-09",
               "at": 1799460609000,
-              "amount": 6.61,
+              "amount": 6.53,
               "days_left": 6.9
             },
             {
@@ -70,8 +70,8 @@
               "days_left": 30.5
             }
           ],
-          "credit_expiry_d7": 6.61,
-          "credit_expiry_d30": 632.23,
+          "credit_expiry_d7": 6.53,
+          "credit_expiry_d30": 632.15,
           "week_progress": [
             false,
             false,
@@ -105,9 +105,9 @@
             },
             {
               "name": "平台奖励积分",
-              "remaining": 232.23,
+              "remaining": 232.15,
               "total": 3502.0,
-              "used": 3269.77
+              "used": 3269.85
             },
             {
               "name": "模型专属积分",
@@ -226,7 +226,7 @@
               "date": "2027-01-08",
               "at": 1799397719000,
               "amount": 6.0,
-              "days_left": 6.2
+              "days_left": 6.1
             },
             {
               "date": "2027-01-09",
@@ -778,7 +778,7 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798864283978,
+      "snapshot_at": 1798866139627,
       "accounts": [
         {
           "name": "雷小号",
@@ -786,7 +786,7 @@
           "state": "ready",
           "available": true,
           "checkin_status": "",
-          "last_checkin_at": 1798862417279,
+          "last_checkin_at": 1798866099738,
           "quota_items": [
             {
               "balance": 3242,
@@ -861,7 +861,7 @@
           "state": "ready",
           "available": true,
           "checkin_status": "",
-          "last_checkin_at": 1798862418138,
+          "last_checkin_at": 1798866100757,
           "quota_items": [
             {
               "balance": 928,
