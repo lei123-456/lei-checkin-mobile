@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-02 16:38:35",
+  "at": "2027-01-02 17:23:12",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -42,14 +42,14 @@
               "source": "desktop"
             }
           ],
-          "remaining": 732.15,
+          "remaining": 732.06,
           "credit_total": 4002.0,
           "credit_expiry_at": 1799460609000,
           "credit_expiry_buckets": [
             {
               "date": "2027-01-09",
               "at": 1799460609000,
-              "amount": 6.53,
+              "amount": 6.44,
               "days_left": 6.7
             },
             {
@@ -62,17 +62,17 @@
               "date": "2027-02-01",
               "at": 1801443257000,
               "amount": 100.0,
-              "days_left": 29.7
+              "days_left": 29.6
             },
             {
               "date": "2027-02-02",
               "at": 1801503515000,
               "amount": 100.0,
-              "days_left": 30.4
+              "days_left": 30.3
             }
           ],
-          "credit_expiry_d7": 6.53,
-          "credit_expiry_d30": 632.15,
+          "credit_expiry_d7": 6.44,
+          "credit_expiry_d30": 632.06,
           "week_progress": [
             false,
             false,
@@ -106,9 +106,9 @@
             },
             {
               "name": "平台奖励积分",
-              "remaining": 232.15,
+              "remaining": 232.06,
               "total": 3502.0,
-              "used": 3269.85
+              "used": 3269.94
             },
             {
               "name": "模型专属积分",
@@ -214,7 +214,7 @@
             }
           ],
           "remaining": 922.39,
-          "credit_total": 3172.0,
+          "credit_total": 3162.0,
           "credit_expiry_at": 1799294893000,
           "credit_expiry_buckets": [
             {
@@ -239,7 +239,7 @@
               "date": "2027-01-30",
               "at": 1801276734000,
               "amount": 99.47,
-              "days_left": 27.8
+              "days_left": 27.7
             },
             {
               "date": "2027-01-31",
@@ -251,13 +251,13 @@
               "date": "2027-02-01",
               "at": 1801443260000,
               "amount": 100.0,
-              "days_left": 29.7
+              "days_left": 29.6
             },
             {
               "date": "2027-02-02",
               "at": 1801503528000,
               "amount": 100.0,
-              "days_left": 30.4
+              "days_left": 30.3
             }
           ],
           "credit_expiry_d7": 22.92,
@@ -296,8 +296,8 @@
             {
               "name": "平台奖励积分",
               "remaining": 422.39,
-              "total": 2672.0,
-              "used": 2249.61
+              "total": 2662.0,
+              "used": 2239.61
             },
             {
               "name": "模型专属积分",
@@ -405,12 +405,12 @@
               },
               {
                 "delta": 5,
-                "reason": "登录奖励",
+                "reason": "分享视频奖励",
                 "time": "2027-01-01 10:47:23"
               },
               {
                 "delta": 5,
-                "reason": "观看视频奖励",
+                "reason": "登录奖励",
                 "time": "2027-01-01 10:47:23"
               }
             ],
@@ -475,12 +475,12 @@
           },
           {
             "delta": 5,
-            "reason": "登录奖励",
+            "reason": "分享视频奖励",
             "time": "2027-01-01 10:47:23"
           },
           {
             "delta": 5,
-            "reason": "观看视频奖励",
+            "reason": "登录奖励",
             "time": "2027-01-01 10:47:23"
           }
         ],
@@ -779,7 +779,7 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798878889484,
+      "snapshot_at": 1798879510629,
       "accounts": [
         {
           "name": "雷小号",
