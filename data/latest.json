@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-02 18:38:37",
+  "at": "2027-01-02 19:08:42",
   "ok": true,
   "source": "github-actions",
   "alerts": [],
@@ -193,10 +193,9 @@
             {
               "id": "hy4.1-flash",
               "name": "Hy4.1 flash",
-              "status": "exhausted",
-              "used_percent": 100,
-              "reset_at": 1798886810,
-              "source": "desktop"
+              "status": "normal",
+              "used_percent": 0,
+              "reset_at": null
             },
             {
               "id": "deepseek-v4.1-flash",
@@ -239,7 +238,7 @@
               "date": "2027-01-30",
               "at": 1801276734000,
               "amount": 99.47,
-              "days_left": 27.7
+              "days_left": 27.6
             },
             {
               "date": "2027-01-31",
@@ -437,10 +436,10 @@
             "vip_due_date": 1783785600000
           },
           "reward_after": {
-            "login": null,
-            "watch": null,
-            "share": null,
-            "coins": null
+            "login": true,
+            "watch": true,
+            "share": true,
+            "coins": 20
           },
           "reward_before": {
             "login": true,
@@ -779,7 +778,7 @@
       "ok": true,
       "result": "STATUS_ONLY",
       "report": "豆包：云端无法代签，请在豆包电脑版客户端点「免费体验 / 每日签到 → 立即签到」（已同步 2 个账号：雷小号、我爱计算机）",
-      "snapshot_at": 1798885934614,
+      "snapshot_at": 1798887788647,
       "accounts": [
         {
           "name": "雷小号",
